@@ -147,3 +147,11 @@ Report access failures separately from quality rejections.
 - Structure (12s): cold open on the streamer's shocked frozen reaction (game paused, hand over mouth) -> setup (NPC walks up mid-conversation) -> sudden absurd violence -> back to the frozen reaction. Ends where it starts, so it loops.
 - The reaction can be QUIET: a shocked face sells it. Don't reject only because the reaction is low in dB.
 - First attempt in this format: nick_train_doors (Nick throws a man off the metro -> another train hits him -> "I didn't know there was another train"), 17.7s, sent for owner verdict.
+
+## Sourcing lessons (2026-11-28 daily run, auto)
+- 0 kept from 186 strip-screened (140 + a second 46-clip pass), 44 transcribed, 12 watched at 2 fps, 6 verified in context. Nothing scheduled. About 1 in 5 unsafe on frames again.
+- The 7-day pool is mostly mined: 615 new GTA VI slugs, but the top titles from 11-21..11-24 were already screened under other slugs, and the newest clips (11-25..11-28) are thin because most big streamers have finished the game (lots of 'ending' clips, xQc talk, Fanum stream-title auto clips).
+- Watch for reaction-to-submitted-clips segments: Jynxzi's best-looking clip (bucket truck flung into the sky) was him reacting to a viewer's gameplay, not his own. Pull VOD context before trusting any 'wow' clip.
+- Twitch videoOffsetSeconds was off by about a minute on one Jynxzi clip (scooter); when the VOD window's transcript doesn't contain the clip's words, find the words before trusting the window.
+- Near miss pattern again: trolling line + visible hit + deadpan delivery (Jynxzi 'think fast... gotta have better peripheral vision'). Same leg missing as caseoh_nice_scooter.
+- Slot tracking so far (views at ~48h+): 15:30 slot 428 / 93 / 329, 18:30 slot 348 / 266. Too few rows (<30) to compare slots.
