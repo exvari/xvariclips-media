@@ -610,6 +610,85 @@
    },
    "posted_slot_pt": "Fri 2026-11-27 15:30",
    "buffer_post_id": "6b09dee271e8cc12a6c5f841"
+  },
+  {
+   "id": "2026-11-29_jynxzi_trains_never_come",
+   "status": "selected",
+   "streamer": "Jynxzi",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "moment_key": "jynxzi_fun_fact_trains_never_come_train_passes_inches_away",
+   "source_url": "https://www.twitch.tv/jynxzi/clip/PrettiestCautiousSalmonLeeroyJenkins-mA9pctvQpaK5P9ij",
+   "source_file": "/tmp/claude-0/-home-claude-xvariclips-media/cd910524-deb0-512e-b3cc-66261bcd1b73/scratchpad/run/jynxzi_train_vod.mp4",
+   "source_type": "Twitch VOD 2936316823 @ 13124-13294s (source_file starts at VOD 13124.4s; viewer clip @13180 runs past the beat)",
+   "broadcast_date": "2026-11-22",
+   "upload_date": "2026-11-22",
+   "metrics": [
+    {
+     "twitch_clip_views": 58,
+     "seen": "2026-11-29 19:20 UTC"
+    }
+   ],
+   "in": "17.2",
+   "out": "40.2",
+   "keep": [
+    [
+     17.2,
+     23.0
+    ],
+    [
+     26.0,
+     29.15
+    ],
+    [
+     36.5,
+     40.2
+    ]
+   ],
+   "layout": {
+    "mode": "stack",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": []
+   },
+   "header": "Jynxzi's Fun Fact About Train Tracks",
+   "header_alts": [
+    "Trains never actually come"
+   ],
+   "emphasis": [
+    "never"
+   ],
+   "screen": {
+    "setup": "Jynxzi is driving down a railway line on purpose and tells chat 'if you're ever on a train, you're safe, trains never actually come... unless sometimes, sometimes they do come.'",
+    "payoff": "Seconds later a train screams past inches from his car on the next track and he freezes, jaw dropped, hand over his mouth.",
+    "uncertainty": "VOD context read: the train misses him (adjacent track), so the joke is the jinx + frozen face, not a crash. His reaction is silent (just 'Oh'), which fits the owner's 11-28 'quiet shocked face' reference but not the older 'loud reaction' leg. Two jump cuts remove a 3s pause and 7s of driving (12.6s total; starts on 'Chat, little fun fact' so no sentence is cut). Cam is large (30% of frame) bottom-right, so full frame, no top cam.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"Trains never actually come\" 🚂 Jynxzi in GTA 6 🎥 twitch.tv/jynxzi",
+    "hashtags_tiktok": [
+     "#jynxzi",
+     "#gta6",
+     "#gtavi",
+     "#gaming",
+     "#fyp"
+    ],
+    "instagram": "\"Trains never actually come\" 🚂 Jynxzi in GTA 6",
+    "hashtags_instagram": [
+     "#jynxzi",
+     "#gta6",
+     "#gtavi",
+     "#gaming",
+     "#fyp"
+    ],
+    "cover_text": "JYNXZI'S FUN FACT ABOUT TRAIN TRACKS",
+    "hook_reason": "Confident 'fun fact' that trains never come -> a train blasts past inches away -> frozen jaw-drop face."
+   }
   }
  ]
 }
