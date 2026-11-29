@@ -613,7 +613,7 @@
   },
   {
    "id": "2026-11-29_jynxzi_trains_never_come",
-   "status": "selected",
+   "status": "scheduled",
    "streamer": "Jynxzi",
    "platform": "Twitch",
    "game": "Grand Theft Auto VI",
@@ -688,7 +688,9 @@
     ],
     "cover_text": "JYNXZI'S FUN FACT ABOUT TRAIN TRACKS",
     "hook_reason": "Confident 'fun fact' that trains never come -> a train blasts past inches away -> frozen jaw-drop face."
-   }
+   },
+   "posted_slot_pt": "Sun 2026-11-29 17:00",
+   "buffer_post_id": "6b0c7f593e3c740122de26c6"
   }
  ]
 }

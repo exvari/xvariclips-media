@@ -155,3 +155,10 @@ Report access failures separately from quality rejections.
 - Twitch videoOffsetSeconds was off by about a minute on one Jynxzi clip (scooter); when the VOD window's transcript doesn't contain the clip's words, find the words before trusting the window.
 - Near miss pattern again: trolling line + visible hit + deadpan delivery (Jynxzi 'think fast... gotta have better peripheral vision'). Same leg missing as caseoh_nice_scooter.
 - Slot tracking so far (views at ~48h+): 15:30 slot 428 / 93 / 329, 18:30 slot 348 / 266. Too few rows (<30) to compare slots.
+
+## Sourcing lessons (2026-11-29 daily run, auto)
+- 130 strip-screened (from 401 eligible of 1,105 new GTA VI clips), 49 transcribed, 18 watched at 2 fps, 3 verified in context, 1 kept (jynxzi_trains_never_come, Sun 17:00). About 1 in 5 unsafe on frames again.
+- The pool is now almost all low-view leftovers from 11-22..11-24; the newest clips are thin because most big streamers have finished the game.
+- Jinx pattern worked as a keeper: a confident 'fun fact' ('trains never actually come') then the contradiction lands on screen seconds later, plus a frozen shocked face. Setup and payoff were 14s apart, so two jump cuts were needed to stay near 12s.
+- Recurring near miss: a great visual with only 'oh my gosh' (Speed drawbridge jump). And a big reaction to something too small to see in a far top-down shot (Jynxzi cop) fails the SEEN test.
+- Slot tracking (Buffer metrics snapshot 11-28 20:53 UTC, ~42-45h): hasan (Thu 15:30) 330, lacy bulls (Thu 18:30) 266; speed cart 160 at ~21h (not filled). 15:30: 428/93/329/330, 18:30: 348/266. Still under 30 rows.
