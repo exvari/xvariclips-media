@@ -162,3 +162,10 @@ Report access failures separately from quality rejections.
 - Jinx pattern worked as a keeper: a confident 'fun fact' ('trains never actually come') then the contradiction lands on screen seconds later, plus a frozen shocked face. Setup and payoff were 14s apart, so two jump cuts were needed to stay near 12s.
 - Recurring near miss: a great visual with only 'oh my gosh' (Speed drawbridge jump). And a big reaction to something too small to see in a far top-down shot (Jynxzi cop) fails the SEEN test.
 - Slot tracking (Buffer metrics snapshot 11-28 20:53 UTC, ~42-45h): hasan (Thu 15:30) 330, lacy bulls (Thu 18:30) 266; speed cart 160 at ~21h (not filled). 15:30: 428/93/329/330, 18:30: 348/266. Still under 30 rows.
+
+## Sourcing lessons (2026-11-30 daily run, auto)
+- 0 kept from 160 strip-screened (146 + 14 deeper Speed clips), 13 watched, 1 verified in context. Nothing scheduled. About 1 in 6 unsafe on frames.
+- The 7-day big-streamer pool is effectively exhausted: new clips are 6-150 views, and the best-titled ones turned out to be duplicates of moments already screened under other slugs (CaseOh Peggy scooter = 11-19 caseoh_called_the_hip; Speed alligator = 11-26). Check VOD id + offset against old ledger rows before watching.
+- The VOD check saved a bad post again: CaseOh's 'it cannot be any worse than the last stop' jinx looked ideal (setup, instant pause on the door opening), but the door reveal is a near-naked man in a thong. Never trust a 'pause on reveal' clip without seeing what was paused on.
+- Slot tracking: speed cart (Fri 15:30) 160 at ~92h (flat since ~21h); jynxzi trains (Sun 17:00) 138 at ~18h. 15:30: 428/93/329/330/160, 18:30: 348/266. Still under 30 rows.
+- The Buffer queue is now empty (no scheduled posts left). If the big-streamer list keeps coming up dry, the owner may want to widen the allowed-streamer list or the time window; this run kept to the current rules.
