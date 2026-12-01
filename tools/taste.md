@@ -169,3 +169,11 @@ Report access failures separately from quality rejections.
 - The VOD check saved a bad post again: CaseOh's 'it cannot be any worse than the last stop' jinx looked ideal (setup, instant pause on the door opening), but the door reveal is a near-naked man in a thong. Never trust a 'pause on reveal' clip without seeing what was paused on.
 - Slot tracking: speed cart (Fri 15:30) 160 at ~92h (flat since ~21h); jynxzi trains (Sun 17:00) 138 at ~18h. 15:30: 428/93/329/330/160, 18:30: 348/266. Still under 30 rows.
 - The Buffer queue is now empty (no scheduled posts left). If the big-streamer list keeps coming up dry, the owner may want to widen the allowed-streamer list or the time window; this run kept to the current rules.
+
+## Sourcing lessons (2026-12-01 daily run, auto)
+- 0 kept from 166 strip-screened (all eligible new clips), 13 watched at 2 fps, 5 verified in context. Nothing scheduled for the second run in a row; the Buffer queue is still empty. About 1 in 7 unsafe on frames.
+- The allowed big-streamer pool is dry: every new eligible clip was 5-1,100 views, no non-allowed GTA VI clip reached 50k, and most big streamers have finished the story (credits, endings, 'thoughts on GTA 6' talk). Nick Eh 30 is the only allowed streamer still producing gameplay, and his clips are mostly the curse-kill bit (gore/fire) or mild.
+- Near misses again miss exactly one leg: Nick racing a granny on mobility scooters (visual + big laugh, no line), CaseOh 'Ma'am, you walked right in front of me' (visual + line, no reaction), CaseOh 'what if I got epilepsy' (line + reaction, dark night shot).
+- Boardwalk/beach scenes almost always have swimsuit NPCs in frame; treat any beach clip as unsafe unless the frames are checked end to end.
+- Slot tracking: jynxzi trains (Sun 17:00) 145 views at ~41h (not yet 48h, ledger left empty); speed cart 161 at ~4 days. Still under 30 rows.
+- The current rules (allowed list or 50k+, 7-day window) leave nothing to post. The owner may want to decide whether to widen the streamer list or the window, or allow older clips from the launch week.
