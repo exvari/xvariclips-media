@@ -31,6 +31,29 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
 - Preferred format for clips: the owner's reference (landscape full frame, no burned captions, cold-open on the reaction, loop). For easter eggs and finds, add one short burned-in label.
 
+## Quality gate: owner 2026-12-01 ("make the clips good… not messy… I'm not doing a million correction prompts")
+Don't improvise a new style each day. Use ONE fixed format per content type, and don't schedule until every check below passes.
+
+**Fixed formats**
+- **Funny clip:** landscape 1920x1080 full frame, no burned captions, no header. A cold open of ≤1s on the reaction face, then the setup, the payoff and the reaction, so it loops. 8–18s.
+- **Easter egg or find:** landscape 1920x1080 full frame plus ONE burned label at the top (Anton, white with a black outline, ≤6 words, on screen the whole time, e.g. "GTA 6 EASTER EGG: BIGFOOT"). It shows the thing clearly for ≥2s. 8–20s.
+- Audio for both: loudness normalized to -14 LUFS. Never bleeped, never muted.
+
+**Checks you must run on the FINAL file before scheduling.** Write the results in decisions.csv. If any one fails, fix it or drop the clip.
+1. **Frames:** pull 12 frames across the final file and look at them.
+   - The first frame is the hook (reaction face or the thing itself).
+   - The payoff is on screen.
+   - No black frames, no menus, no cutscene leftovers.
+   - Nothing flagged.
+2. **Speech boundaries:** transcribe the final file.
+   - It doesn't start mid-word, except for the deliberate cold open.
+   - It doesn't end before the streamer finishes the line.
+   - The payoff line is in it.
+3. **Context:** you watched ±15s around the moment (VOD or a longer clip), so you know nothing funnier comes right after and the setup isn't missing.
+4. **Label:** if it has one, it's spelled right, says what's actually shown, and doesn't cover the facecam or the key action.
+5. **Size and format:** h264, yuv420p, 30 or 60fps, ≤50MB, and the raw.githubusercontent URL returns 200 with the full size.
+6. **The approved test:** put it next to the approved clips in taste.md (speed_alien_ksi, caseoh_keep_it_pristine, nick_train_doors). Would the owner approve it without asking for a fix? If not, fix it first.
+
 ## Steps
 1. **Setup**
    - `pip install --break-system-packages -r requirements.txt`
