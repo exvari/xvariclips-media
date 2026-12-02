@@ -20,6 +20,17 @@ What went wrong and the rules that now apply:
 - **6–12s, one beat.** Today's were 19–23s.
 - **Before scheduling, compare against the approved list** in taste.md (speed_alien_ksi, caseoh_keep_it_pristine, lacy_dog_then_cops, kai_gf_found_the_ex, speed_its_a_stick_up). If it's not as funny as those, don't post it.
 
+## Owner direction 2026-12-01: post GTA 6 content EVERY day ("we must post")
+After two days with 0 kept and nothing posted, the owner said: "just post gta 6 content… any easter eggs and/or guns to find and/or clips… any content that can be good content we must post."
+- **Every run schedules at least 1 post, up to 2.** A day with nothing posted is a failure.
+- **Content allowed now (any GTA 6, must be safe):**
+  1. Funny streamer clips. These are still the best. On weak days, use the best near miss: safe, a clear visual, and a line.
+  2. **Easter eggs and secrets** found on stream (search clip titles for easter egg, secret, hidden, reference, ufo, bigfoot, ghost, alien, mystery, rare). Burn in one short caption naming it ("GTA 6 easter egg: …"). It must show the thing clearly.
+  3. **Weapons, cars and money to find** (hidden gun, free weapon, rare car, money spot). It must show where it is on screen. Caption: "Hidden <item> in GTA 6 📍" goes in the post text; the burned-in text names the place in words.
+  4. Insane moments: wild physics, huge crashes, big stunts. They must be clearly visible.
+- The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
+- Preferred format for clips: the owner's reference (landscape full frame, no burned captions, cold-open on the reaction, loop). For easter eggs and finds, add one short burned-in label.
+
 ## Steps
 1. **Setup**
    - `pip install --break-system-packages -r requirements.txt`
