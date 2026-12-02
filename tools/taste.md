@@ -177,3 +177,12 @@ Report access failures separately from quality rejections.
 - Boardwalk/beach scenes almost always have swimsuit NPCs in frame; treat any beach clip as unsafe unless the frames are checked end to end.
 - Slot tracking: jynxzi trains (Sun 17:00) 145 views at ~41h (not yet 48h, ledger left empty); speed cart 161 at ~4 days. Still under 30 rows.
 - The current rules (allowed list or 50k+, 7-day window) leave nothing to post. The owner may want to decide whether to widen the streamer list or the window, or allow older clips from the launch week.
+
+## Sourcing lessons (2026-12-02 daily run, auto)
+- First run under the owner's 12-01 "post every day" lanes. Widened eligibility to easter-egg / find / stunt titles from any channel (plus the big-streamer list and 50k+): 178 eligible, 139 strip-screened and transcribed, 13 watched, 1 verified in context, 1 kept and scheduled (Wed 18:30).
+- The keeper came from the easter-egg lane, not the funny lane: ohnePixel finds a giant nest on top of a lattice tower whose game prompt literally reads "EASTER EGG". When the game itself labels the thing on screen, the burned label can quote it and stay true to the footage.
+- Easter-egg titles are noisy: "crash" titles are mostly vehicle crashes (or game crashes), "alien"/"ghost" clips are mostly dark night shots, and "Free Willy" was a scripted mission cutscene. Read the frames before trusting the title.
+- Twitch videoOffsetSeconds was off by ~55s again (ohnePixel); align on the clip's words before cutting from the VOD.
+- clipper.py only renders 9:16. The 12-01 landscape formats (funny + easter egg) were rendered by hand with ffmpeg; the command is in the batch.json record's `render` field.
+- The allowed big-streamer funny pool is still dry (Speed/Kai/Jynxzi/CaseOh clips are now 20-80 views, mostly finales, menus, flagged scenes or reactions to viewer clips).
+- Slot tracking: jynxzi trains (Sun 17:00) 146 views at ~64h. Still under 30 rows with views_48h.
