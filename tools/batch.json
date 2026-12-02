@@ -1,6 +1,6 @@
 {
- "batch": "2026-11-27 daily run (auto)",
- "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass for the allowed big-streamer list + Kick (xqc/adinross/n3on); VOD context pulled for the keeper",
+ "batch": "2026-12-02 daily run (auto)",
+ "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass (30 channels) + Kick 9 channels; VOD context pulled for the keeper",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -691,6 +691,60 @@
    },
    "posted_slot_pt": "Sun 2026-11-29 17:00",
    "buffer_post_id": "6b0c7f593e3c740122de26c6"
+  },
+  {
+   "id": "2026-12-02_pixel_tower_easter_egg",
+   "status": "selected",
+   "streamer": "ohnePixel",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "easter_egg",
+   "moment_key": "ohne_tower_top_nest_literal_easter_egg",
+   "source_url": "https://www.twitch.tv/ohnepixel/clip/BluePolishedDonutTheRinger-PqVlJPxLS5w9gGjg",
+   "source_file": "/tmp/claude-0/-home-claude-xvariclips-media/84fad960-40ea-5b81-9f01-2cfb43d9b265/scratchpad/run/hq/021.mp4",
+   "source_type": "Twitch clip (1080p60)",
+   "broadcast_date": "2026-11-28",
+   "upload_date": "2026-11-28",
+   "vod": "2943252066",
+   "vod_note": "Twitch videoOffsetSeconds says 7434 but the clip's 'that's funny as shit' line is at VOD ~7400.5, so the clip really starts ~VOD 7379; VOD window 7400-7720 pulled and transcribed",
+   "metrics": [
+    {
+     "views": 454,
+     "seen": "2026-12-02 19:20 UTC"
+    }
+   ],
+   "in": "12.0",
+   "out": "26.3",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": []
+   },
+   "label": "GTA 6'S LITERAL EASTER EGG",
+   "render": "ffmpeg by hand (clipper.py renders 9:16 only): 1080p60 HEVC source -> 1920x1080 60fps h264 yuv420p CRF20, Anton 84px white/7px black outline label centered at y=36, two-pass loudnorm -14 LUFS / TP -1.5",
+   "screen": {
+    "setup": "ohnePixel climbs to the top of a huge lattice tower and finds a giant bird's nest up there.",
+    "payoff": "The game's prompt on the nest literally reads 'EASTER EGG' (decorated eggs inside); he cracks up, hand over mouth, 'No way, Rockstar! That's funny as shit. Oh my god', and picks up a pink egg.",
+    "uncertainty": "Mid-size streamer (not on the big-streamer list) and only 454 clip views; posted under the owner's 2026-12-01 'easter eggs' lane, not the funny-clip lane.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "Rockstar put a literal Easter egg in a giant nest on top of this tower 🥚😭 🎥 twitch.tv/ohnepixel",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#eastereggs",
+     "#ohnepixel",
+     "#gaming"
+    ],
+    "cover_text": "GTA 6'S LITERAL EASTER EGG"
+   }
   }
  ]
 }
