@@ -191,3 +191,10 @@ Report access failures separately from quality rejections.
 - Owner: "actually did pretty well": 321 views and 30 likes in 2 hours (~9% like rate, well above the account's usual).
 - Recipe that worked: landscape full frame, no burned captions, cold open on the shocked face, setup line ("it'd be a real shame if these doors…"), visible absurd payoff (thrown off, second train), deadpan line ("I didn't know there was another train"), loops.
 - Prefer this format and this kind of beat (announced bad idea -> carries it out -> unexpected extra consequence) above everything else.
+
+## Sourcing lessons (2026-12-03 daily run, auto)
+- 153 strip-screened and transcribed (111 from the usual pass + a 42-clip second pass over unscreened 11-26..12-03 category clips from other channels), 6 watched at 2-3 fps, 2 verified in context, 1 kept and scheduled (jynxzi_egg_was_joking, Thu 15:30).
+- The keeper is the nick_train_doors recipe again: Jynxzi announces "this is gonna land on a random civilian and probably kill them", throws the tower's giant easter egg, the game cuts to an influencer NPC whose car gets smashed, and he freezes, hand over mouth, "I was joking". Big streamer + jinx line + visible payoff + shocked face.
+- An easter egg that already went out can still give a second post when a different streamer gets a different, funnier beat out of it (pixel found the nest; Jynxzi threw the egg). Watch the owner's reaction to back-to-back tower posts.
+- The second pass (non-allowed channels, 1k-27k views, titles about animals/crashes/chaos) gave nothing: about 1 in 3 of those clips were unsafe on frames (IRL cleavage cams, bikini/lingerie/nude NPC scenes), the rest small or dark. Not worth repeating at that size.
+- Twitch videoOffsetSeconds was ~13s off this time (Jynxzi); align on the clip's words, as before.

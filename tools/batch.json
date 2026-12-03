@@ -1,6 +1,6 @@
 {
- "batch": "2026-12-02 daily run (auto)",
- "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass (30 channels) + Kick 9 channels; VOD context pulled for the keeper",
+ "batch": "2026-12-03 daily run (auto)",
+ "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass (34 channels) + Kick 9 channels + a second pass over unscreened 11-26..12-03 category clips; VOD context pulled for the keeper",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -694,7 +694,7 @@
   },
   {
    "id": "2026-12-02_pixel_tower_easter_egg",
-   "status": "selected",
+   "status": "scheduled",
    "streamer": "ohnePixel",
    "platform": "Twitch",
    "game": "Grand Theft Auto VI",
@@ -745,6 +745,68 @@
     ],
     "cover_text": "GTA 6'S LITERAL EASTER EGG"
    }
+  },
+  {
+   "id": "2026-12-03_jynxzi_egg_was_joking",
+   "streamer": "Jynxzi",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny",
+   "broadcast_date": "2026-12-02",
+   "upload_date": "2026-12-02",
+   "source_url": "https://www.twitch.tv/jynxzi/clip/FilthyPeacefulScorpionMoreCowbell-BvNiOUveqOYx9QN0",
+   "source_type": "Twitch clip (1080p60 HEVC)",
+   "source_file": "/tmp/claude-0/-home-claude-xvariclips-media/a35a81aa-fd82-5942-84cb-45336856dfc3/scratchpad/run/keep/jynx_egg_src.mp4",
+   "vod": "2932568279",
+   "vod_note": "Twitch videoOffsetSeconds 11403; the clip's 'All right, this is gonna land' is at VOD ~11390.6 (window 11320-11523 pulled and transcribed)",
+   "moment_key": "jynxzi_throws_tower_easter_egg_jokes_kills_civilian_egg_smashes_influencer_car",
+   "in": "14.55",
+   "out": "34.8",
+   "keep": [
+    [
+     30.8,
+     31.5
+    ],
+    [
+     14.55,
+     22.3
+    ],
+    [
+     25.3,
+     34.8
+    ]
+   ],
+   "layout": {
+    "blur": [],
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "mode": "landscape"
+   },
+   "status": "scheduled",
+   "render": "ffmpeg by hand (clipper.py renders 9:16 only): 1080p60 HEVC clip -> 3 segments (0.7s cold open on the hand-over-mouth reaction, setup+throw, NPC cutscene+smash+reaction) -> 1920x1080 60fps h264 yuv420p CRF20, 20-30ms audio fades at cuts, two-pass loudnorm -14 LUFS + limiter; no burned captions",
+   "screen": {
+    "setup": "On top of the tower with the giant easter-egg nest, Jynxzi picks up a huge striped egg and announces 'this is gonna land on a random civilian and probably kill them' before throwing it off.",
+    "payoff": "The game follows the egg down to an influencer NPC on the phone in a convertible; it smashes into his car and covers it in yolk, and Jynxzi, hand over mouth: 'Oh my god, I'm fronting, I was joking, I was joking, what the f***'.",
+    "boundaries_checked": true,
+    "uncertainty": "Same tower easter egg as yesterday's pixel_tower_easter_egg post (different streamer, different beat: the egg throw and smash). Two jump cuts remove 2.4s of falling and the start of the NPC cutscene to stay at 18.0s. The egg impact is a scripted cutscene, so the comedy is the jinx line + reaction, the nick_train_doors recipe."
+   },
+   "posting": {
+    "tiktok": "\"This is gonna land on a random civilian\" 🥚😭 Jynxzi in GTA 6 🎥 twitch.tv/jynxzi",
+    "hashtags_tiktok": [
+     "#jynxzi",
+     "#gta6",
+     "#gtavi",
+     "#gaming",
+     "#fyp"
+    ]
+   },
+   "posted_slot_pt": "Thu 2026-12-03 15:30",
+   "buffer_post_id": "6b11c5eeebe07c47ff19effd"
   }
  ]
 }
