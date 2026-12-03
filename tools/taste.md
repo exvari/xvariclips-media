@@ -186,3 +186,8 @@ Report access failures separately from quality rejections.
 - clipper.py only renders 9:16. The 12-01 landscape formats (funny + easter egg) were rendered by hand with ffmpeg; the command is in the batch.json record's `render` field.
 - The allowed big-streamer funny pool is still dry (Speed/Kai/Jynxzi/CaseOh clips are now 20-80 views, mostly finales, menus, flagged scenes or reactions to viewer clips).
 - Slot tracking: jynxzi trains (Sun 17:00) 146 views at ~64h. Still under 30 rows with views_48h.
+
+## 2026-12-02 WIN: nick_train_doors (owner's reference format)
+- Owner: "actually did pretty well": 321 views and 30 likes in 2 hours (~9% like rate, well above the account's usual).
+- Recipe that worked: landscape full frame, no burned captions, cold open on the shocked face, setup line ("it'd be a real shame if these doors…"), visible absurd payoff (thrown off, second train), deadpan line ("I didn't know there was another train"), loops.
+- Prefer this format and this kind of beat (announced bad idea -> carries it out -> unexpected extra consequence) above everything else.
