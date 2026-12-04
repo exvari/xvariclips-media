@@ -201,3 +201,11 @@ Report access failures separately from quality rejections.
 
 ## 2026-12-03 owner: NO cold opens
 - jynxzi_egg_was_joking began with a 0.7s flash of the ending: "retarded 3-4 frames of a part towards the end". It reads as a glitch and spoils the payoff. Clips start on the setup, end on the reaction. (The nick_train_doors win did well despite its cold open, not because of it.)
+
+## Sourcing lessons (2026-12-04 daily run, auto)
+- 152 strip-screened (1,035 new GTA VI clips, 191 eligible), 107 transcribed, 13 watched, 3 verified in context, 2 rendered, 1 kept and scheduled (darkviper_damn_train_easter_egg, Fri 15:30). About 1 in 9 unsafe on frames.
+- Keeper came from the easter-egg lane again: a reference to an older GTA (San Andreas' 'follow the damn train, CJ') spoken by the game itself, plus the streamer recognising it on stream. Callbacks to older GTA games are a lane worth searching titles for ('reference', 'san andreas', 'vice city', 'GTA 4/5').
+- Check the FINAL file, not just the source sheet: nick_bulldozer_derails_train looked like a keeper on the VOD sheet ('you can derail a train with a bulldozer!'), but on the rendered 14.5s cut the derail itself doesn't read (train just stops, camera in the bushes), so it was dropped.
+- Backup on file for a dry day: Nick's sewer TMNT easter egg (four turtles + pizza + 'sensei' rat), dark but real; see decisions.csv 2026-12-04.
+- Twitch videoOffsetSeconds was off again (DarkViper ~45s, Nick bulldozer ~30s); align on words.
+- Slot tracking: pixel_tower (Wed 18:30) 365 views and nick_train_doors (Wed 15:30) 325 at ~41-44h, jynxzi_egg (Thu 15:30) 357 at ~20h; none at 48h yet, so views_48h left empty. Under 30 rows.

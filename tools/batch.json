@@ -1,6 +1,6 @@
 {
- "batch": "2026-12-03 daily run (auto)",
- "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass (34 channels) + Kick 9 channels + a second pass over unscreened 11-26..12-03 category clips; VOD context pulled for the keeper",
+ "batch": "2026-12-04 daily run (auto)",
+ "window": "Twitch GTA VI category (24h+7d first page) + 7d channel pass (34 channels) + Kick 9 channels; VOD context pulled for 3 finalists",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -807,6 +807,62 @@
    },
    "posted_slot_pt": "Thu 2026-12-03 15:30",
    "buffer_post_id": "6b11c5eeebe07c47ff19effd"
+  },
+  {
+   "id": "2026-12-04_darkviper_damn_train_easter_egg",
+   "status": "scheduled",
+   "streamer": "DarkViperAU",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "easter_egg",
+   "moment_key": "darkviper_lucia_chases_train_all_you_had_to_do_was_get_on_the_damn_train_sa_reference",
+   "source_url": "https://clips.twitch.tv/RelentlessGrotesqueChamoisRitzMitz-RvLlKkIgOYjzjC4-",
+   "source_file": "/tmp/claude-0/-home-claude-xvariclips-media/ce6eaf23-3d65-5ebf-94da-621e3827c845/scratchpad/run/dl/hd014.mp4",
+   "source_type": "Twitch clip (1440p60 HEVC)",
+   "broadcast_date": "2026-12-03",
+   "upload_date": "2026-12-04",
+   "vod": "2948351411",
+   "vod_note": "Twitch videoOffsetSeconds 9799; the 'damn train' line is at VOD ~9786 (window 9740-9860 pulled and transcribed)",
+   "metrics": [
+    {
+     "views": 291,
+     "seen": "2026-12-04 19:20 UTC"
+    }
+   ],
+   "in": "1.6",
+   "out": "21.3",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": []
+   },
+   "label": "GTA 6 EASTER EGG: SAN ANDREAS",
+   "render": "ffmpeg by hand (clipper.py renders 9:16 only): 1440p60 HEVC clip -> 1920x1080 60fps h264 yuv420p CRF20, Anton 84px white/7px black outline label centered at y=36, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms audio fades",
+   "screen": {
+    "setup": "Lucia sprints along the elevated metro track trying to catch a train that is pulling away.",
+    "payoff": "The game plays 'All you had to do was get on the damn train, Lucia!' (GTA San Andreas' 'follow the damn train, CJ' meme), Lucia says 'Excuse me?', FAILED, and DarkViper laughs: 'What an amazing reference, that's awesome. I didn't know that was in the game.'",
+    "uncertainty": "Not on the big-streamer list and only 291 clip views; posted under the 12-01 easter-egg lane. Third train-themed post in under a week (after jynxzi_trains_never_come and nick_train_doors). The joke is partly audio (the line), so it leans on viewers knowing the SA meme; the label names it.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"All you had to do was get on the damn train, Lucia!\" 🚂😭 GTA 6 brought back the San Andreas line 🎥 twitch.tv/darkviperau",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gtasanandreas",
+     "#eastereggs",
+     "#darkviperau"
+    ],
+    "cover_text": "GTA 6 EASTER EGG: SAN ANDREAS"
+   },
+   "posted_slot_pt": "Fri 2026-12-04 15:30",
+   "buffer_post_id": "6b1317a4e6d8f4e4b9a2d1f0"
   }
  ]
 }
