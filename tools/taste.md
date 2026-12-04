@@ -198,3 +198,6 @@ Report access failures separately from quality rejections.
 - An easter egg that already went out can still give a second post when a different streamer gets a different, funnier beat out of it (pixel found the nest; Jynxzi threw the egg). Watch the owner's reaction to back-to-back tower posts.
 - The second pass (non-allowed channels, 1k-27k views, titles about animals/crashes/chaos) gave nothing: about 1 in 3 of those clips were unsafe on frames (IRL cleavage cams, bikini/lingerie/nude NPC scenes), the rest small or dark. Not worth repeating at that size.
 - Twitch videoOffsetSeconds was ~13s off this time (Jynxzi); align on the clip's words, as before.
+
+## 2026-12-03 owner: NO cold opens
+- jynxzi_egg_was_joking began with a 0.7s flash of the ending: "retarded 3-4 frames of a part towards the end". It reads as a glitch and spoils the payoff. Clips start on the setup, end on the reaction. (The nick_train_doors win did well despite its cold open, not because of it.)

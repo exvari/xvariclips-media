@@ -29,13 +29,16 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
   3. **Weapons, cars and money to find** (hidden gun, free weapon, rare car, money spot). It must show where it is on screen. Caption: "Hidden <item> in GTA 6 📍" goes in the post text; the burned-in text names the place in words.
   4. Insane moments: wild physics, huge crashes, big stunts. They must be clearly visible.
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
-- Preferred format for clips: the owner's reference (landscape full frame, no burned captions, cold-open on the reaction, loop). For easter eggs and finds, add one short burned-in label.
+- Preferred format for clips: the owner's reference (landscape full frame, no burned captions, loop). For easter eggs and finds, add one short burned-in label.
+
+## Owner verdict 2026-12-03: NO COLD OPENS, EVER
+jynxzi_egg_was_joking opened with a 0.7s flash of the ending (the yolk car and his reaction). The owner: "literally starts with 3-4 frames of a part towards the end of the video". A sub-second flash reads as a glitch, and it spoils the payoff. Every clip starts at the start of its setup. If you need a hook, cut tighter into the setup instead.
 
 ## Quality gate: owner 2026-12-01 ("make the clips good… not messy… I'm not doing a million correction prompts")
 Don't improvise a new style each day. Use ONE fixed format per content type, and don't schedule until every check below passes.
 
 **Fixed formats**
-- **Funny clip:** landscape 1920x1080 full frame, no burned captions, no header. A cold open of ≤1s on the reaction face, then the setup, the payoff and the reaction, so it loops. 8–18s.
+- **Funny clip:** landscape 1920x1080 full frame, no burned captions, no header. **NO cold open.** Start on the setup, go to the payoff, end on the reaction, so it loops naturally. 8–18s.
 - **Easter egg or find:** landscape 1920x1080 full frame plus ONE burned label at the top (Anton, white with a black outline, ≤6 words, on screen the whole time, e.g. "GTA 6 EASTER EGG: BIGFOOT"). It shows the thing clearly for ≥2s. 8–20s.
 - Audio for both: loudness normalized to -14 LUFS. Never bleeped, never muted.
 
@@ -46,7 +49,8 @@ Don't improvise a new style each day. Use ONE fixed format per content type, and
    - No black frames, no menus, no cutscene leftovers.
    - Nothing flagged.
 2. **Speech boundaries:** transcribe the final file.
-   - It doesn't start mid-word, except for the deliberate cold open.
+   - It doesn't start mid-word.
+   - **Frame 1 belongs to the setup.** No frames from later in the clip at the start (no cold open, no flash-forward).
    - It doesn't end before the streamer finishes the line.
    - The payoff line is in it.
 3. **Context:** you watched ±15s around the moment (VOD or a longer clip), so you know nothing funnier comes right after and the setup isn't missing.
