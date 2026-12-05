@@ -31,6 +31,9 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
 - Preferred format for clips: the owner's reference (landscape full frame, no burned captions, loop). For easter eggs and finds, add one short burned-in label.
 
+## Top priority from performance data (2026-12-05)
+The damn-train easter egg got 5.1k views, about 13x anything else. When choosing between candidates, rank the ones that call back to a famous GTA meme or older Rockstar game first. Name the reference in the label and quote the meme line in the post caption, since that's what people search.
+
 ## Owner direction 2026-12-04: "work always": 2 posts every day
 - Every run schedules **2 posts** (the best 2 that pass the quality gate). Only drop to 1 if the second-best would fail a check.
 - Slots (PT): Mon–Fri 15:30 + 18:30; Sat 16:30 + 19:30; Sun 17:00 + 19:30.

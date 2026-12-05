@@ -209,3 +209,8 @@ Report access failures separately from quality rejections.
 - Backup on file for a dry day: Nick's sewer TMNT easter egg (four turtles + pizza + 'sensei' rat), dark but real; see decisions.csv 2026-12-04.
 - Twitch videoOffsetSeconds was off again (DarkViper ~45s, Nick bulldozer ~30s); align on words.
 - Slot tracking: pixel_tower (Wed 18:30) 365 views and nick_train_doors (Wed 15:30) 325 at ~41-44h, jynxzi_egg (Thu 15:30) 357 at ~20h; none at 48h yet, so views_48h left empty. Under 30 rows.
+
+## 2026-12-05 BIGGEST WIN so far: darkviper_damn_train_easter_egg
+- 5,131 views, 124 likes, 14 saves in 10h. Next best is ~380, so it's 13x the usual.
+- Why it worked: (1) a famous meme callback ("all you had to do was follow the damn train, CJ", San Andreas nostalgia) that viewers recognise instantly; (2) the burned label names the reference ("GTA 6 EASTER EGG: SAN ANDREAS"); (3) the post caption quotes the meme line, and TikTok turned it into a search suggestion ("all you gotta do is get on the damn train"), so it gets search traffic; (4) a clear visual payoff (the FAILED screen); (5) the streamer's laughing cam in frame.
+- Do more of: easter eggs and moments that call back to famous GTA memes and older games (San Andreas, Vice City, GTA IV/V, RDR2). Put the meme or reference words in both the label and the caption, because people search them.
