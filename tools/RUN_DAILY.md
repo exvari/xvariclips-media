@@ -31,6 +31,11 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
 - Preferred format for clips: the owner's reference (landscape full frame, no burned captions, loop). For easter eggs and finds, add one short burned-in label.
 
+## Owner direction 2026-12-04: "work always": 2 posts every day
+- Every run schedules **2 posts** (the best 2 that pass the quality gate). Only drop to 1 if the second-best would fail a check.
+- Slots (PT): Mon–Fri 15:30 + 18:30; Sat 16:30 + 19:30; Sun 17:00 + 19:30.
+- When the owner's own PS5 footage lands in `footage/`, guides made from it take one of the 2 slots each day ahead of streamer clips.
+
 ## Owner verdict 2026-12-03: NO COLD OPENS, EVER
 jynxzi_egg_was_joking opened with a 0.7s flash of the ending (the yolk car and his reaction). The owner: "literally starts with 3-4 frames of a part towards the end of the video". A sub-second flash reads as a glitch, and it spoils the payoff. Every clip starts at the start of its setup. If you need a hook, cut tighter into the setup instead.
 
