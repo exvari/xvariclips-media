@@ -31,6 +31,12 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
 - Preferred format for clips: the owner's reference (landscape full frame, no burned captions, loop). For easter eggs and finds, add one short burned-in label.
 
+## Owner direction 2026-12-05: "it can be anything… prioritize what u believe can be the meta"
+Any GTA 6 content is allowed if it's good enough to spark engagement (still safe, still no duplicates). You decide what the meta is, using data:
+- **Step 0 of every run: check performance.** Use Buffer `list_posts` (sent posts) for TikTok channel 6b03a9578541f09ecb6ef4f4 to read each post's views, likes, saves and comments. Append new rows to `tools/performance.csv` (date, id, lane, views, likes, saves, comments). Then rank the lanes (meme/nostalgia easter egg, funny streamer clip, plain easter egg, find/guide, chaos) by median views over the last 14 days.
+- Spend today's 2 slots on the top-ranked lanes. Once a week (Sundays), try one experimental format (a top-3 compilation, "GTA 6 vs GTA 5", a myth-buster, a "things you missed") so the meta keeps getting tested.
+- Write one line in the run report: which lane is winning and why.
+
 ## Top priority from performance data (2026-12-05)
 The damn-train easter egg got 5.1k views, about 13x anything else. When choosing between candidates, rank the ones that call back to a famous GTA meme or older Rockstar game first. Name the reference in the label and quote the meme line in the post caption, since that's what people search.
 
