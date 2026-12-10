@@ -222,3 +222,11 @@ Report access failures separately from quality rejections.
 - Put the famous meme line in the caption even when the clip doesn't say it ('Niko, it's your cousin! Let's go bowling!'), as with damn_train; the label names the character.
 - Buffer upload_asset is refused ('connector requires additional permissions'); create_post with a video { url } (raw GitHub URL) still works.
 - Slot tracking: views_48h for pixel_tower (806), jynxzi_egg (390) and damn_train (8,113) were filled from a 5-7 day read, not a true 48h read, because no run happened in between. Under 30 rows.
+
+## Sourcing lessons (2026-12-10 daily run, auto)
+- BLOCKED: the Buffer connector is now signed in to a different Buffer account (yodhikari003, org "My organization": pocketcutaway / pocketcutawaystudios / BlinkWrld). The @xvariclips TikTok channel 6b03a9578541f09ecb6ef4f4 returns 403, so no Step 0 performance read and nothing scheduled. Never post to the other channels as a fallback.
+- 174 strip-screened and transcribed (1,090 new GTA VI clips), 9 watched, 2 verified in context, 1 rendered and QC-passed (varg_pool_backrooms_glitch), 0 scheduled.
+- The meme/nostalgia lane was thin: no new cameo or older-GTA reference clips in the 7-day pool. Internet-meme lines ('I'm in the backrooms', 'thanks Obama', 'do a barrel roll') are the nearest substitute; only use them when the visual is clear on its own.
+- Glitch clips from streams without a facecam can still work when the visual is big and centred (body falling through the map) and the voice carries the line; keep the jinx line ('almost flawless') at the start.
+- Custom death screens are a small easter-egg lane (CROAKED when you die as the frog); most of those missions are very dark.
+- Two-branch trim of a 1080p HEVC source in one ffmpeg filter graph got OOM-killed (8 GB); cut each keep range as its own input (-ss/-t) and concat instead.

@@ -1,6 +1,6 @@
 {
- "batch": "2026-12-09 daily run (auto)",
- "window": "Twitch GTA VI category (24h/7d/30d first page) + 7d channel pass (40 channels) + Kick 9 channels; VOD context pulled for 2 finalists",
+ "batch": "2026-12-10 daily run (auto)",
+ "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (45 channels) + Kick 9 channels; VOD context pulled for 2 finalists. Buffer blocked (connector signed in to a different Buffer account), nothing scheduled",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -27,7 +27,7 @@
     ],
     "blur": []
    },
-   "header": "Speed Found an Alien in GTA 6\u2026 'KSI, It Was You!'",
+   "header": "Speed Found an Alien in GTA 6… 'KSI, It Was You!'",
    "header_alts": [
     "Speed found the GTA 6 alien"
    ],
@@ -39,7 +39,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "KSI was the alien all along \ud83d\ude2d #ishowspeed",
+    "tiktok": "KSI was the alien all along 😭 #ishowspeed",
     "hashtags_tiktok": [
      "#ishowspeed",
      "#ksi",
@@ -48,7 +48,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "KSI was the alien all along \ud83d\ude2d #ishowspeed",
+    "instagram": "KSI was the alien all along 😭 #ishowspeed",
     "hashtags_instagram": [
      "#ishowspeed",
      "#ksi",
@@ -56,7 +56,7 @@
      "#gtavi",
      "#gaming"
     ],
-    "cover_text": "SPEED FOUND AN ALIEN IN GTA 6\u2026 'KSI, IT WAS YOU!'",
+    "cover_text": "SPEED FOUND AN ALIEN IN GTA 6… 'KSI, IT WAS YOU!'",
     "hook_reason": "He yells 'KSI! It was you the whole time, you fat forehead motherf***er!' and grabs his phone for a picture."
    }
   },
@@ -107,7 +107,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "he called it and then said it wasn't him \ud83d\ude2d #ludwig",
+    "tiktok": "he called it and then said it wasn't him 😭 #ludwig",
     "hashtags_tiktok": [
      "#ludwig",
      "#gta6",
@@ -115,7 +115,7 @@
      "#twitchclips",
      "#fyp"
     ],
-    "instagram": "he called it and then said it wasn't him \ud83d\ude2d #ludwig",
+    "instagram": "he called it and then said it wasn't him 😭 #ludwig",
     "hashtags_instagram": [
      "#ludwig",
      "#gta6",
@@ -159,7 +159,7 @@
     "blur": [],
     "blur_cam": false
    },
-   "header": "Charlie Snipes the Driver\u2026 The Truck Gets Revenge",
+   "header": "Charlie Snipes the Driver… The Truck Gets Revenge",
    "header_alts": [
     "Posthumous vehicular manslaughter"
    ],
@@ -173,7 +173,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "posthumous vehicular manslaughter \ud83d\udc80 #moistcr1tikal",
+    "tiktok": "posthumous vehicular manslaughter 💀 #moistcr1tikal",
     "hashtags_tiktok": [
      "#moistcr1tikal",
      "#penguinz0",
@@ -181,7 +181,7 @@
      "#gtavi",
      "#fyp"
     ],
-    "instagram": "posthumous vehicular manslaughter \ud83d\udc80",
+    "instagram": "posthumous vehicular manslaughter 💀",
     "hashtags_instagram": [
      "#moistcr1tikal",
      "#penguinz0",
@@ -253,7 +253,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"is it the legs, bro?\" \ud83d\udc80 family friendly Nick Eh 30 \ud83c\udfa5 @nickeh30",
+    "tiktok": "\"is it the legs, bro?\" 💀 family friendly Nick Eh 30 🎥 @nickeh30",
     "hashtags_tiktok": [
      "#nickeh30",
      "#gta6",
@@ -261,7 +261,7 @@
      "#familyfriendly",
      "#fyp"
     ],
-    "instagram": "\"is it the legs, bro?\" \ud83d\udc80 family friendly Nick Eh 30",
+    "instagram": "\"is it the legs, bro?\" 💀 family friendly Nick Eh 30",
     "hashtags_instagram": [
      "#nickeh30",
      "#gta6",
@@ -321,7 +321,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"I'm so locked right now\" \ud83d\udc80 one wrong button in GTA 6 \ud83c\udfa5 twitch.tv/tminnzy",
+    "tiktok": "\"I'm so locked right now\" 💀 one wrong button in GTA 6 🎥 twitch.tv/tminnzy",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -329,7 +329,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "\"I'm so locked in right now\" \ud83d\udc80 one wrong button in GTA 6",
+    "instagram": "\"I'm so locked in right now\" 💀 one wrong button in GTA 6",
     "hashtags_instagram": [
      "#gta6",
      "#gtavi",
@@ -388,7 +388,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"It's an alligator. Shut up!\" \ud83d\ude2d GTA 6 nature documentary \ud83c\udfa5 twitch.tv/missmikkaa",
+    "tiktok": "\"It's an alligator. Shut up!\" 😭 GTA 6 nature documentary 🎥 twitch.tv/missmikkaa",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -396,7 +396,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "\"it's an alligator. shut up!\" \ud83d\ude2d GTA 6 nature documentary",
+    "instagram": "\"it's an alligator. shut up!\" 😭 GTA 6 nature documentary",
     "hashtags_instagram": [
      "#gta6",
      "#gtavi",
@@ -455,7 +455,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"Can I pet them?\" \ud83d\udc06 \"Okay, I'm sorry!\" GTA 6 \ud83c\udfa5 twitch.tv/hasanabi",
+    "tiktok": "\"Can I pet them?\" 🐆 \"Okay, I'm sorry!\" GTA 6 🎥 twitch.tv/hasanabi",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -463,7 +463,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "\"can I pet them?\" \ud83d\udc06 \"okay I'm sorry!\" GTA 6",
+    "instagram": "\"can I pet them?\" 🐆 \"okay I'm sorry!\" GTA 6",
     "hashtags_instagram": [
      "#gta6",
      "#gtavi",
@@ -522,7 +522,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"I'll set you guys free\" \ud83d\udc02 \"OW!\" Lacy in GTA 6",
+    "tiktok": "\"I'll set you guys free\" 🐂 \"OW!\" Lacy in GTA 6",
     "hashtags_tiktok": [
      "#lacy",
      "#gta6",
@@ -530,7 +530,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "\"I'll set you guys free\" \ud83d\udc02 \"OW!\" Lacy in GTA 6",
+    "instagram": "\"I'll set you guys free\" 🐂 \"OW!\" Lacy in GTA 6",
     "hashtags_instagram": [
      "#lacy",
      "#gta6",
@@ -589,7 +589,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "Speed stole grandma's mobility scooter to outrun the cops \ud83d\ude2d \"this slow ass car, bro\" \ud83c\udfa5 @ishowspeed",
+    "tiktok": "Speed stole grandma's mobility scooter to outrun the cops 😭 \"this slow ass car, bro\" 🎥 @ishowspeed",
     "hashtags_tiktok": [
      "#ishowspeed",
      "#gta6",
@@ -597,7 +597,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "Speed stole grandma's mobility scooter to outrun the cops \ud83d\ude2d \"this slow ass car, bro\" \ud83c\udfa5 @ishowspeed",
+    "instagram": "Speed stole grandma's mobility scooter to outrun the cops 😭 \"this slow ass car, bro\" 🎥 @ishowspeed",
     "hashtags_instagram": [
      "#ishowspeed",
      "#gta6",
@@ -670,7 +670,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"Trains never actually come\" \ud83d\ude82 Jynxzi in GTA 6 \ud83c\udfa5 twitch.tv/jynxzi",
+    "tiktok": "\"Trains never actually come\" 🚂 Jynxzi in GTA 6 🎥 twitch.tv/jynxzi",
     "hashtags_tiktok": [
      "#jynxzi",
      "#gta6",
@@ -678,7 +678,7 @@
      "#gaming",
      "#fyp"
     ],
-    "instagram": "\"Trains never actually come\" \ud83d\ude82 Jynxzi in GTA 6",
+    "instagram": "\"Trains never actually come\" 🚂 Jynxzi in GTA 6",
     "hashtags_instagram": [
      "#jynxzi",
      "#gta6",
@@ -735,7 +735,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "Rockstar put a literal Easter egg in a giant nest on top of this tower \ud83e\udd5a\ud83d\ude2d \ud83c\udfa5 twitch.tv/ohnepixel",
+    "tiktok": "Rockstar put a literal Easter egg in a giant nest on top of this tower 🥚😭 🎥 twitch.tv/ohnepixel",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -796,7 +796,7 @@
     "uncertainty": "Same tower easter egg as yesterday's pixel_tower_easter_egg post (different streamer, different beat: the egg throw and smash). Two jump cuts remove 2.4s of falling and the start of the NPC cutscene to stay at 18.0s. The egg impact is a scripted cutscene, so the comedy is the jinx line + reaction, the nick_train_doors recipe."
    },
    "posting": {
-    "tiktok": "\"This is gonna land on a random civilian\" \ud83e\udd5a\ud83d\ude2d Jynxzi in GTA 6 \ud83c\udfa5 twitch.tv/jynxzi",
+    "tiktok": "\"This is gonna land on a random civilian\" 🥚😭 Jynxzi in GTA 6 🎥 twitch.tv/jynxzi",
     "hashtags_tiktok": [
      "#jynxzi",
      "#gta6",
@@ -851,7 +851,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"All you had to do was get on the damn train, Lucia!\" \ud83d\ude82\ud83d\ude2d GTA 6 brought back the San Andreas line \ud83c\udfa5 twitch.tv/darkviperau",
+    "tiktok": "\"All you had to do was get on the damn train, Lucia!\" 🚂😭 GTA 6 brought back the San Andreas line 🎥 twitch.tv/darkviperau",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -907,7 +907,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"Niko, it's your cousin! Let's go bowling!\" \ud83c\udfb3 Niko Bellic is back in GTA 6 and Fanum lost it \ud83d\ude2d \ud83c\udfa5 twitch.tv/fanum",
+    "tiktok": "\"Niko, it's your cousin! Let's go bowling!\" 🎳 Niko Bellic is back in GTA 6 and Fanum lost it 😭 🎥 twitch.tv/fanum",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -977,7 +977,7 @@
     "boundaries_checked": true
    },
    "posting": {
-    "tiktok": "\"I'm just suffering from success, bro\" \ud83d\udc80 Jimmy De Santa from GTA 5 is in GTA 6 \ud83c\udfa5 twitch.tv/dansgaming",
+    "tiktok": "\"I'm just suffering from success, bro\" 💀 Jimmy De Santa from GTA 5 is in GTA 6 🎥 twitch.tv/dansgaming",
     "hashtags_tiktok": [
      "#gta6",
      "#gtavi",
@@ -989,6 +989,68 @@
    },
    "posted_slot_pt": "Wed 2026-12-09 18:30",
    "buffer_post_id": "6b19b2350fc1e806a4753dbf"
+  },
+  {
+   "id": "2026-12-10_varg_pool_backrooms_glitch",
+   "streamer": "Vargskelethor",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "chaos_glitch",
+   "status": "rendered-not-scheduled",
+   "source_url": "https://clips.twitch.tv/CoyNurturingOpossumPRChase-Vb6GSxWwiQFMgwgI",
+   "source_type": "Twitch clip at 1080p60 (hevc source)",
+   "source_file": "scratchpad work_1210/hq/066.mp4",
+   "vod": "2951351396",
+   "vod_note": "clip starts ~VOD 1772; context windows 1740-1790 and 1790-1920 pulled and transcribed",
+   "upload_date": "2026-12-06",
+   "broadcast_date": "2026-12-06",
+   "keep": [
+    [
+     0.7,
+     4.5
+    ],
+    [
+     7.2,
+     15.7
+    ],
+    [
+     35.4,
+     39.6
+    ]
+   ],
+   "in": "0.7",
+   "out": "39.6",
+   "label": "GTA 6 POOL GLITCH",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": []
+   },
+   "moment_key": "varg_watch_this_flamingo_pool_almost_flawless_falls_through_map_im_in_the_backrooms_i_see_god",
+   "screen": {
+    "setup": "After 'watch this', Jason jumps into a hotel pool hugging an inflatable flamingo: 'Yes, yes, almost flawless, almost flawless.'",
+    "payoff": "He sinks straight through the pool floor and falls flailing into a black void ('no no no, my flamingo, what the f***'), then: 'I'm in the f***ing backrooms. Well, I see God.' as a white light floods the screen.",
+    "uncertainty": "No facecam on this stream, so the reaction is voice only. Mid-size streamer (1.8k clip views). Two jump cuts. About 2s of the void is near-black (HUD visible).",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"Almost flawless\" 😭 then GTA 6 sent him to the backrooms 🦩🕳️ 🎥 twitch.tv/vargskelethor",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#backrooms",
+     "#gtaglitch",
+     "#gaming"
+    ],
+    "cover_text": "GTA 6 POOL GLITCH"
+   },
+   "render": "ffmpeg by hand: 1080p60 Twitch clip -> three keep ranges cut separately (re-encode), concat, Anton 84px white/7px black label centred y=36, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20"
   }
  ]
 }
