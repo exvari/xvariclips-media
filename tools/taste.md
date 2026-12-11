@@ -230,3 +230,11 @@ Report access failures separately from quality rejections.
 - Glitch clips from streams without a facecam can still work when the visual is big and centred (body falling through the map) and the voice carries the line; keep the jinx line ('almost flawless') at the start.
 - Custom death screens are a small easter-egg lane (CROAKED when you die as the frog); most of those missions are very dark.
 - Two-branch trim of a 1080p HEVC source in one ffmpeg filter graph got OOM-killed (8 GB); cut each keep range as its own input (-ss/-t) and concat instead.
+
+## Sourcing lessons (2026-12-11 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md instead of being scheduled. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else).
+- 150 strip-screened and transcribed (1,106 GTA VI clips, 884 new), 11 watched, 2 verified in context, 1 kept (mikkaa_bigfoot_binoculars). About 1 in 5 unsafe on frames again; the big-streamer pool is still finales, credits and club scenes.
+- Keeper pattern: a jumpscare easter egg (coin binoculars -> Bigfoot fills the view -> dives into the swamp). Bigfoot is the most famous GTA San Andreas myth, so it fits the nostalgia lane: name the myth in the post caption. Binoculars, scopes and photo modes are worth searching titles for ('binoculars', 'jumpscare', 'bigfoot', 'scared').
+- When a source has risky angles (short outfits, beach), cut tight around the payoff instead of rejecting the whole moment: the same Bigfoot encounter was rejected on 12-09 ('bigfoot is a troll') for its angles; today's cut keeps only the binocular view and the payoff.
+- faster-whisper small.en can hallucinate short reactions under game audio ('Oh my god! Oh my god!' on this clip was not there per medium.en and the loudness trace). Check reaction lines against a second pass before quoting them.
+- Twitch videoOffsetSeconds was ~30s late this time (MissMikkaa); align on frames when the words are sparse.

@@ -1,6 +1,6 @@
 {
- "batch": "2026-12-10 daily run (auto)",
- "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (45 channels) + Kick 9 channels; VOD context pulled for 2 finalists. Buffer blocked (connector signed in to a different Buffer account), nothing scheduled",
+ "batch": "2026-12-11 daily run (auto)",
+ "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (51 channels) + Kick 9 channels; VOD context pulled for 2 finalists. Buffer not used (owner direction 2026-12-10): clip handed to the owner via tools/today.md",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -1051,6 +1051,55 @@
     "cover_text": "GTA 6 POOL GLITCH"
    },
    "render": "ffmpeg by hand: 1080p60 Twitch clip -> three keep ranges cut separately (re-encode), concat, Anton 84px white/7px black label centred y=36, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20"
+  },
+  {
+   "id": "2026-12-11_mikkaa_bigfoot_binoculars",
+   "streamer": "MissMikkaa",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "meme_easter_egg",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/missmikkaa/clip/LuckyShyPieShadyLulu-M6GngbDz5IKxts_5",
+   "source_type": "Twitch clip at 1080p60 (hevc source)",
+   "source_file": "scratchpad run/hq/113.mp4",
+   "vod": "2949922836",
+   "vod_note": "Twitch videoOffsetSeconds 29572 is ~30s late; clip starts ~VOD 29542. Window 29530-29630 pulled, frames + transcript read: she walks onto the pier, uses the coin binoculars, Bigfoot jumpscare at ~29560; afterwards 'Gotta love it here', leans over the rail, looks again ('sussy business' over there), then hunting talk. Nothing funnier after.",
+   "upload_date": "2026-12-05",
+   "broadcast_date": "2026-12-05",
+   "in": "1.40",
+   "out": "10.30",
+   "label": "GTA 6 EASTER EGG: BIGFOOT",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": []
+   },
+   "moment_key": "mikkaa_lucia_coin_binoculars_swamp_bigfoot_jumpscare_rahh_jumps_into_water",
+   "screen": {
+    "setup": "Lucia steps up to a $1 coin binocular on a swamp boardwalk and pans across the water and a house on the far bank.",
+    "payoff": "Bigfoot jumps into the binocular view with glowing orange eyes ('Rahh!'), then is standing right next to her at the rail, vaults it and dives into the water ('Oh holy f***!' in-game); MissMikkaa's cam goes from shocked to laughing.",
+    "uncertainty": "Bigfoot is clearly on screen for ~1.6s (jumpscare), under the 2s guide. The streamer barely speaks (shocked face, then laughs); the line is Lucia's in-game one. Small streamer (50 clip views); easter-egg lane, not the funny-streamer lane. Cut skips the rear-angle shots of Lucia's short outfit before and after (the 12-09 'bigfoot is a troll' clip was rejected for those angles).",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "The GTA San Andreas Bigfoot myth finally came true 😭 she just wanted to use the binoculars 🔭 🎥 twitch.tv/missmikkaa",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#bigfoot",
+     "#gtaeasteregg",
+     "#gaming"
+    ],
+    "suggested_slot_pt": "Fri 2026-12-11 18:30",
+    "cover_text": "GTA 6 EASTER EGG: BIGFOOT"
+   },
+   "render": "ffmpeg by hand: 1080p60 Twitch clip, -ss 1.40 -t 8.90 -> 1920x1080 60fps h264 high yuv420p CRF20 veryfast, Anton 84px white/7px black label centred y=36, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades"
   }
  ]
 }
