@@ -31,6 +31,12 @@ After two days with 0 kept and nothing posted, the owner said: "just post gta 6 
 - The safety rules are unchanged: no nudity or sex scenes, no gore, no duplicates.
 - Preferred format for clips: the owner's reference (landscape full frame, no burned captions, loop). For easter eggs and finds, add one short burned-in label.
 
+## Owner direction 2026-12-10: NO BUFFER. Hand the clips to the owner instead
+The Buffer connector on this account now belongs to the owner's partner. Do NOT call any Buffer tool: no reads, no posts, on any channel. Skip step 0's Buffer stats (use tools/performance.csv as it stands) and replace step 6 with this:
+- Push each final clip to `clips/` as before and check the raw URL returns 200.
+- Write `tools/today.md` (overwrite it): for each clip, the raw download URL, the post caption with hashtags ready to paste, and the suggested posting time (the usual slots).
+- End the run report with the same list (URL + caption + time) so the push notification leads the owner to it. He posts them himself.
+
 ## Owner direction 2026-12-05: "it can be anything… prioritize what u believe can be the meta"
 Any GTA 6 content is allowed if it's good enough to spark engagement (still safe, still no duplicates). You decide what the meta is, using data:
 - **Step 0 of every run: check performance.** Use Buffer `list_posts` (sent posts) for TikTok channel 6b03a9578541f09ecb6ef4f4 to read each post's views, likes, saves and comments. Append new rows to `tools/performance.csv` (date, id, lane, views, likes, saves, comments). Then rank the lanes (meme/nostalgia easter egg, funny streamer clip, plain easter egg, find/guide, chaos) by median views over the last 14 days.
