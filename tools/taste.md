@@ -238,3 +238,10 @@ Report access failures separately from quality rejections.
 - When a source has risky angles (short outfits, beach), cut tight around the payoff instead of rejecting the whole moment: the same Bigfoot encounter was rejected on 12-09 ('bigfoot is a troll') for its angles; today's cut keeps only the binocular view and the payoff.
 - faster-whisper small.en can hallucinate short reactions under game audio ('Oh my god! Oh my god!' on this clip was not there per medium.en and the loudness trace). Check reaction lines against a second pass before quoting them.
 - Twitch videoOffsetSeconds was ~30s late this time (MissMikkaa); align on frames when the words are sparse.
+
+## Sourcing lessons (2026-12-12 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but the 7-day pool had no new meme/nostalgia callbacks at all.
+- 161 strip-screened and transcribed (1,299 GTA VI clips, 1,053 new), 9 watched, 1 verified in context, 1 kept (carmen_heli_without_crashing, funny lane, jinx recipe). About 1 in 8 unsafe on frames or dialogue.
+- IRL facecams with a low-cut top: instead of rejecting a good gameplay moment, crop the cam corner out of the landscape frame (crop=1536:864:384:216 + scale back to 1080p, a 1.25x zoom). That also removes chat and the minimap. Costs the on-screen reaction, so only do it when the voice carries the reaction and the action sits centre/right.
+- Cinematic slow-motion crash cameras with in-game subtitles usually mean the lines are game dialogue, not the streamer (ramez jet ski): check who is speaking before counting a 'line'.
+- Twitch videoOffsetSeconds was ~30s late again (Carmen); align on words.

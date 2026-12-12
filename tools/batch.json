@@ -1100,6 +1100,66 @@
     "cover_text": "GTA 6 EASTER EGG: BIGFOOT"
    },
    "render": "ffmpeg by hand: 1080p60 Twitch clip, -ss 1.40 -t 8.90 -> 1920x1080 60fps h264 high yuv420p CRF20 veryfast, Anton 84px white/7px black label centred y=36, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades"
+  },
+  {
+   "id": "2026-12-12_carmen_heli_without_crashing",
+   "streamer": "Carmen",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/carmen/clip/PhilanthropicTolerantOxThisIsSparta-Xn26TXvcL5XIPUTy",
+   "source_type": "Twitch clip at 1080p60 (hevc source)",
+   "source_file": "scratchpad run/hq/079.mp4",
+   "vod": "2953154978",
+   "vod_note": "Twitch videoOffsetSeconds 1141 is ~30s late; clip starts ~VOD 1111.5. Window 1087-1225 pulled, frames + transcript read: Lucia climbs to a rooftop helipad, on the phone 'I'll come pick you up in a helicopter' (over a map screen), lifts off, 'I can do this without crashing' x2, spins into the tower, bails, dies inside the building, WASTED; then over a black load screen 'Are you f***ing kidding me? That is not how today's gonna go', and ~70s later 'Wipe the VOD, girls. It never happened.' Nothing funnier within reach.",
+   "upload_date": "2026-12-08",
+   "broadcast_date": "2026-12-08",
+   "in": "2.20",
+   "out": "26.00",
+   "cuts": [
+    [
+     "2.20",
+     "5.20"
+    ],
+    [
+     "11.30",
+     "26.00"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0.2,
+     0.2,
+     0.8,
+     0.8
+    ],
+    "blur": [],
+    "note": "crop=1536:864:384:216 then scale to 1920x1080: removes the top-left cam (low-cut top, cleavage visible = flag risk per 12-09/12-10 precedent), chat and minimap. No blur."
+   },
+   "moment_key": "carmen_lucia_helipad_i_can_do_this_without_crashing_heli_spins_into_tower_emergency_wasted",
+   "screen": {
+    "setup": "Lucia's helicopter sits on a rooftop helipad and Carmen says 'Okay, I can do this without crashing.'",
+    "payoff": "Seconds after lift-off the helicopter tilts, spins into the neighbouring tower ('Engine destroyed'), Lucia bails and smashes into the building while Carmen screams 'Emergency! Emergency!', WASTED.",
+    "uncertainty": "Small streamer (52 clip views), not on the big-streamer list. Cam cropped out for safety, so the reaction is voice only. One jump cut (drops her repeat of the line, 5.2->11.3). 17.7s, at the top of the 8-18s funny range.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"Okay, I can do this without crashing\" 💀🚁 🎥 twitch.tv/carmen",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Sat 2026-12-12 16:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 hevc Twitch clip, two cuts (-ss 2.2 -t 3.0) + (-ss 11.3 -t 14.7) as separate inputs, concat, crop=1536:864:384:216 + lanczos scale 1920x1080, 60fps h264 high yuv420p CRF20 veryfast, two-pass loudnorm -14 LUFS / TP -1.5 (measured -14.1), 30/50ms fades, no burned text"
   }
  ]
 }
