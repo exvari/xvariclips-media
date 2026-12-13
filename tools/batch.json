@@ -1,6 +1,6 @@
 {
- "batch": "2026-12-11 daily run (auto)",
- "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (51 channels) + Kick 9 channels; VOD context pulled for 2 finalists. Buffer not used (owner direction 2026-12-10): clip handed to the owner via tools/today.md",
+ "batch": "2026-12-13 daily run (auto)",
+ "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (59 channels) + Kick 9 channels; 158 picked, 157 downloaded and strip-screened, 154 transcribed, 12 watched at 2 fps, 2 verified in context (alyska, sheriffeli). Buffer not used (owner direction 2026-12-10): clip handed to the owner via tools/today.md",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -1160,6 +1160,66 @@
     "cover_text": null
    },
    "render": "ffmpeg by hand: 1080p60 hevc Twitch clip, two cuts (-ss 2.2 -t 3.0) + (-ss 11.3 -t 14.7) as separate inputs, concat, crop=1536:864:384:216 + lanczos scale 1920x1080, 60fps h264 high yuv420p CRF20 veryfast, two-pass loudnorm -14 LUFS / TP -1.5 (measured -14.1), 30/50ms fades, no burned text"
+  },
+  {
+   "id": "2026-12-13_alyska_waterfall_not_fine",
+   "streamer": "alyska",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/alyska/clip/SmallHyperGazelleHeyGuys-DM07eVIkXNTRxAs6",
+   "source_type": "Twitch VOD 2952831784 HLS segments at 1080p60 (h264)",
+   "source_file": "work/run1213/vod/alyska1080.mp4 (VOD seconds 3390-3440)",
+   "vod": "2952831784",
+   "vod_note": "Twitch videoOffsetSeconds 3416 is ~20s late; the clip starts ~VOD 3395.7. Window 3340-3480 pulled at 720p60, frames + transcript read: map screen until 3395, Lucia at a waterfall in Mount Kalaga National Park, 'It has got to conclude at some point. I think if I jump off here, it'll be fine', dives off the rocks into the rapids, 'Oh god, oh god, this rocks', WASTED; over the black load screen 'It was not fine'; on respawn 'That was crunchy. I thought it was deeper (x2)', then back to her car and a parcel mission. Nothing funnier within reach. The viewer clip ended at 'it was not fine' and missed 'That was crunchy'.",
+   "upload_date": "2026-12-08",
+   "broadcast_date": "2026-12-08",
+   "in": "3399.5",
+   "out": "3420.8",
+   "cuts": [
+    [
+     "3399.5",
+     "3413.0"
+    ],
+    [
+     "3417.6",
+     "3420.8"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full uncropped 1080p frame, her cam stays top-right where the stream has it (hoodie, safe). No blur, no burned text."
+   },
+   "moment_key": "alyska_lucia_waterfall_i_think_if_i_jump_off_here_itll_be_fine_dives_into_rapids_wasted_it_was_not_fine_that_was_crunchy",
+   "screen": {
+    "setup": "Lucia stands on the rocks above a waterfall and alyska says 'I think if I jump off here, it'll be fine.'",
+    "payoff": "She dives into the shallow rapids ('Oh god, oh god, this rocks'), WASTED, alyska laughs behind her hand: 'It was not fine... That was crunchy.'",
+    "uncertainty": "Small streamer (375 clip views), not on the big-streamer list. Jinx recipe (like caseoh_keep_it_pristine / carmen_heli). The fall is in a dim, rocky shot, so the shallow water reads mostly through her line. One jump cut skips ~4.6s of black load screen. 16.7s.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"I think if I jump off here, it'll be fine\" 💀🌊 🎥 twitch.tv/alyska",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Sun 2026-12-13 17:00",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD window, two cuts (-ss 9.5 -t 13.5) + (-ss 27.6 -t 3.2) as separate inputs, concat, 60fps h264 high yuv420p CRF20 veryfast, two-pass loudnorm -14 LUFS / TP -1.5 (measured -13.6), 30/50ms fades, no burned text"
   }
  ]
 }

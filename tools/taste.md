@@ -245,3 +245,11 @@ Report access failures separately from quality rejections.
 - IRL facecams with a low-cut top: instead of rejecting a good gameplay moment, crop the cam corner out of the landscape frame (crop=1536:864:384:216 + scale back to 1080p, a 1.25x zoom). That also removes chat and the minimap. Costs the on-screen reaction, so only do it when the voice carries the reaction and the action sits centre/right.
 - Cinematic slow-motion crash cameras with in-game subtitles usually mean the lines are game dialogue, not the streamer (ramez jet ski): check who is speaking before counting a 'line'.
 - Twitch videoOffsetSeconds was ~30s late again (Carmen); align on words.
+
+## Sourcing lessons (2026-12-13 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but for the 3rd day running the 7-day pool had no meme/nostalgia callbacks or older-GTA cameos.
+- 157 strip-screened, 154 transcribed (1,331 GTA VI clips, 1,038 new), 12 watched, 2 verified in context, 1 kept (alyska_waterfall_not_fine, funny lane, jinx recipe). About 1 in 6 unsafe on frames.
+- The VOD paid off again: the viewer clip ended on 'it was not fine'; the better line ('That was crunchy') came 5s later, over the respawn. Skip the black load screen with a jump cut rather than holding on black.
+- Vinesauce has a run of ragdoll/scooter chaos clips, but its VODs aren't saved (video = null), so the context check can't be done, and the scooter-launch moment has blood + a dead-pigeon close-up. Three clippers clipped the same moment under different titles; treat same-minute clips from one channel as one moment.
+- An AI partner doing something stupid (sheriffeli's Jason leaping off a helipad) is a good premise, but only when the camera is close enough to see it.
+- Twitch videoOffsetSeconds was ~20s late (alyska); align on words.
