@@ -253,3 +253,11 @@ Report access failures separately from quality rejections.
 - Vinesauce has a run of ragdoll/scooter chaos clips, but its VODs aren't saved (video = null), so the context check can't be done, and the scooter-launch moment has blood + a dead-pigeon close-up. Three clippers clipped the same moment under different titles; treat same-minute clips from one channel as one moment.
 - An AI partner doing something stupid (sheriffeli's Jason leaping off a helipad) is a good premise, but only when the camera is close enough to see it.
 - Twitch videoOffsetSeconds was ~20s late (alyska); align on words.
+
+## Sourcing lessons (2026-12-14 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clips went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else).
+- 160 strip-screened and transcribed (2,623 GTA VI clips from an 83-channel 7d pass + category, 2,163 new after filters), 14 watched, 3 verified in context, 3 rendered and QC-passed: 2 easter eggs (ghost ship, Platypus IV) for today's slots + 1 stunt spare.
+- The nostalgia lane came back after 4 dry days, and from 1-2k-view clips, not the top of the feed: a ship hull reading "PLATYPUS IV / LIBERTY CITY" (Niko's GTA IV ship) and a Flying Dutchman ghost ship seen from a lighthouse. Low-view titles with "easter egg", "GTA 4", "remaster", "lighthouse" are worth downloading even at 1 view.
+- Both finds were surrounded by unsafe footage (a nude character walking up to the ship; a thong outfit on the lighthouse). Cutting to the photo-mode / binocular view alone keeps the find and drops the risk: first-person views (binoculars, scopes, photo mode, phone camera) are naturally safe frames.
+- When the game sits in a stream layout with chat over it, crop the game area and letterbox it (scale 1700x956, pad to 1920x1080) so the label sits in the black top bar instead of on top of the text it's labelling.
+- Twitch videoOffsetSeconds was ~60s late on two clips (jill, elina) and ~15s early on one (kyr); align on words or frames as before.

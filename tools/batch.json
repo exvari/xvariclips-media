@@ -1220,6 +1220,178 @@
     "cover_text": null
    },
    "render": "ffmpeg by hand: 1080p60 VOD window, two cuts (-ss 9.5 -t 13.5) + (-ss 27.6 -t 3.2) as separate inputs, concat, 60fps h264 high yuv420p CRF20 veryfast, two-pass loudnorm -14 LUFS / TP -1.5 (measured -13.6), 30/50ms fades, no burned text"
+  },
+  {
+   "id": "2026-12-14_jill_ghost_ship_easter_egg",
+   "streamer": "jill",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "easter_egg",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/jill/clip/SpinelessIronicManateeVoteYea-E6IQ8N7ql8OHouPg",
+   "source_type": "Twitch VOD 2949420083 HLS segments at 1080p60",
+   "source_file": "VOD seconds 7190-7230 (scratch, not committed)",
+   "vod": "2949420083",
+   "vod_note": "Twitch videoOffsetSeconds 7230 is ~60s late. Window 7180-7330 read: climbing the lighthouse and walking the gallery in a thong/bikini outfit (unsafe), binocular view of the ghost ship 7199.3-7212.4 (\"The Flying Dutchman!\" 7206.9), then back on the gallery.",
+   "upload_date": "2026-12-13",
+   "broadcast_date": "2026-12-04",
+   "cuts": [
+    [
+     "7199.4",
+     "7212.1"
+    ]
+   ],
+   "label": "GTA 6 EASTER EGG: GHOST SHIP",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Crop 1376x774 at (16,116) of the 1080p frame, scaled to 1920x1080: keeps the binocular view, removes jill's cam (low-cut top) and the sponsor overlays. No blur."
+   },
+   "moment_key": "jill_lighthouse_binoculars_flying_dutchman_glowing_ghost_ship_sails_past_and_vanishes",
+   "screen": {
+    "setup": "At night on top of a lighthouse, Lucia looks out to sea through the binoculars.",
+    "payoff": "A glowing green ghost ship sails across the view, jill shouts and then \"The Flying Dutchman!\", and the ship fades away.",
+    "uncertainty": "No streamer face (cam cropped for safety); the voice carries the reaction. 1-view clip.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"The Flying Dutchman!\" 👻🚢 A glowing ghost ship sails past and vanishes, spotted through the binoculars at the top of the lighthouse at night. 🎥 twitch.tv/jill",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6eastereggs",
+     "#ghostship",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Mon 2026-12-14 15:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep ranges cut separately (re-encode), concat, crop=1376:774:16:116 + lanczos scale to 1080p, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades, Anton 84px white/7px black label centred y=36; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "7199.4",
+   "out": "7212.1"
+  },
+  {
+   "id": "2026-12-14_elina_platypus_gta4_ship",
+   "streamer": "elina",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "easter_egg",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/elina/clip/TriangularNastyPepperoniJonCarnage-2ap_jX17K-edBOEN",
+   "source_type": "Twitch VOD 2953158336 HLS segments at 1080p60",
+   "source_file": "VOD seconds 10270-10320 (scratch, not committed)",
+   "vod": "2953158336",
+   "vod_note": "Twitch videoOffsetSeconds 10364 is ~60s late. Windows 10060-10500 read: drives to the docks, walks up to the ship with her character nude (unsafe), photo mode on the hull \"PLATYPUS IV / LIBERTY CITY / 290428\" from ~10214 for ~3.5 min of date talk with chat, then runs off (still nude). Some segments DMCA-muted before 10260; the used range has audio.",
+   "upload_date": "2026-12-08",
+   "broadcast_date": "2026-12-08",
+   "cuts": [
+    [
+     "10281.2",
+     "10288.9"
+    ],
+    [
+     "10304.9",
+     "10308.5"
+    ]
+   ],
+   "label": "GTA 6 EASTER EGG: GTA IV'S SHIP",
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0.211,
+     0.042,
+     0.573,
+     0.573
+    ],
+    "blur": [],
+    "note": "Crop 1100x619 at (405,45) of the game area, scaled to 1700x956 inside a black 1920x1080 frame (124px top bar holds the label). Cam (low-cut top) cropped out. A few chat words remain top-left in some frames. No blur."
+   },
+   "moment_key": "elina_photo_mode_ship_hull_platypus_iv_liberty_city_290428_gta4_release_date_29_april",
+   "screen": {
+    "setup": "In photo mode, the hull of a docked cargo ship reads PLATYPUS IV / LIBERTY CITY / 290428.",
+    "payoff": "elina connects it to GTA IV (the Platypus is the ship Niko arrives on): \"The official release date of GTA 4... 29th of April worldwide.\"",
+    "uncertainty": "Static, dark shot; quiet delivery. The callback is the hook, not the visual. One jump cut in a static shot.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"Niko, it's your cousin! Let's go bowling!\" 🎳🚢 The Platypus is back: the ship that brought Niko Bellic to Liberty City in GTA IV is docked in GTA 6, and the number on the hull reads 290428. GTA IV came out 29 April 2008 👀 🎥 twitch.tv/elina",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtaiv",
+     "#nikobellic",
+     "#gta6eastereggs",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Mon 2026-12-14 18:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep ranges cut separately (re-encode), concat, crop=1100:619:405:45 + scale 1700x956 + pad 1920x1080 at (110,124), two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades, Anton 84px white/7px black label centred y=36; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "10281.2",
+   "out": "10308.5"
+  },
+  {
+   "id": "2026-12-14_kyr_kickflip_over_cop",
+   "streamer": "kyr_sp33dy",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/kyr_sp33dy/clip/HelplessTubularPistachioMau5--fwmfUTvpurLYUzv",
+   "source_type": "Twitch VOD 2952412641 HLS segments at 1080p60",
+   "source_file": "VOD seconds 3770-3800 (scratch, not committed)",
+   "vod": "2952412641",
+   "vod_note": "Twitch videoOffsetSeconds 3796; the flip is at ~3783. Window 3720-3860 read: drives out of a garage, the flip over the police SUV, \"From the future\", then \"You just got truck stamped\" over a separate crash and a cop shootout; nothing funnier.",
+   "upload_date": "2026-12-08",
+   "broadcast_date": "2026-12-07",
+   "cuts": [
+    [
+     "3781.2",
+     "3792.9"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full uncropped 1080p frame, his cam stays top-right (cap + headset). No blur, no burned text."
+   },
+   "moment_key": "kyr_red_supercar_flips_over_police_suv_im_gonna_land_this_trajectory_lands_on_wheels_im_from_the_future",
+   "screen": {
+    "setup": "Speedy drives a red supercar through a junction toward a police SUV.",
+    "payoff": "The car cartwheels over the cop in the slow-motion crash cam while he says \"I can already tell by the trajectory, I'm gonna land this\" - it lands on its wheels - \"From the future.\"",
+    "uncertainty": "Mid-size streamer, calm delivery (no big reaction). Spare for a dry day.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"I can already tell by the trajectory, I'm gonna land this\" 🛹🚔 🎥 twitch.tv/kyr_sp33dy",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Tue 2026-12-15 15:30 (spare)",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep ranges cut separately (re-encode), concat, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "3781.2",
+   "out": "3792.9"
   }
  ]
 }
