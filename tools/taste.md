@@ -261,3 +261,11 @@ Report access failures separately from quality rejections.
 - Both finds were surrounded by unsafe footage (a nude character walking up to the ship; a thong outfit on the lighthouse). Cutting to the photo-mode / binocular view alone keeps the find and drops the risk: first-person views (binoculars, scopes, photo mode, phone camera) are naturally safe frames.
 - When the game sits in a stream layout with chat over it, crop the game area and letterbox it (scale 1700x956, pad to 1920x1080) so the label sits in the black top bar instead of on top of the text it's labelling.
 - Twitch videoOffsetSeconds was ~60s late on two clips (jill, elina) and ~15s early on one (kyr); align on words or frames as before.
+
+## Sourcing lessons (2026-12-15 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; clips went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but no new callback survived screening today.
+- 170 strip-screened (4,442 GTA VI clips from a 133-channel 7d pass + category, 3,785 new after filters), 63 transcribed, 21 watched, 3 verified in context, 2 rendered and QC-passed (both funny lane: boar/beer for today's 18:30, dahlia cop kick as a spare). About 1 in 8 unsafe on frames.
+- Bulk faster-whisper small.en on 2 CPUs ran ~1 clip/min while strips were building; transcribing only the visual shortlist (base.en for screening, small.en for finalists) cut that to ~5 min. Look at the strips first, then transcribe.
+- The hidden alien body in the bunker lab keeps resurfacing under new titles ('Just found an alien'): it is the approved speed_alien_ksi moment. Treat any green-lit alien-on-a-table clip as a duplicate.
+- A callback said only in words (granny: gnome's undies 'like Tommy Vercetti's shirt') doesn't count when the thing isn't readable on screen.
+- Twitch videoOffsetSeconds was ~6s late (ssohpkc) and ~30s late (dahlia); align on words.

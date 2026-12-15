@@ -1,5 +1,5 @@
 {
- "batch": "2026-12-13 daily run (auto)",
+ "batch": "daily 2026-12-15",
  "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (59 channels) + Kick 9 channels; 158 picked, 157 downloaded and strip-screened, 154 transcribed, 12 watched at 2 fps, 2 verified in context (alyska, sheriffeli). Buffer not used (owner direction 2026-12-10): clip handed to the owner via tools/today.md",
  "clips": [
   {
@@ -1392,6 +1392,122 @@
    "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep ranges cut separately (re-encode), concat, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
    "in": "3781.2",
    "out": "3792.9"
+  },
+  {
+   "id": "2026-12-15_ssohpkc_boar_beer_shotgun",
+   "streamer": "ssohpkc",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/ssohpkc/clip/IronicRefinedDolphinTBTacoRight-nOUfICeb3cAEt9cf",
+   "source_type": "Twitch VOD 2955873411 HLS segments at 1080p60",
+   "source_file": "VOD seconds 26600-26640 (scratch, not committed)",
+   "vod": "2955873411",
+   "vod_note": "Twitch videoOffsetSeconds 26625 is ~6s late. Window 26520-26700 read: boss fight finished, picks up a shotgun ('Shotgun rain, baby'), walks to a beer cooler, a boar charges and slams her into a tree, she grumbles and drinks the beer ('What an asshole, dude... What an absolute asshole'), then 'Frag out' grenade bit. No facecam on this stream.",
+   "upload_date": "2026-12-12",
+   "broadcast_date": "2026-12-11",
+   "cuts": [
+    [
+     "26616.33",
+     "26628.73"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full uncropped 1080p frame. The stream has no facecam and no chat overlay. No blur, no burned text."
+   },
+   "moment_key": "ssohpkc_theres_a_beer_here_boar_charges_into_tree_i_just_got_this_shotgun_and_you_charge_me_when_im_trying_to_drink_beer",
+   "screen": {
+    "setup": "She spots a beer cooler in the woods: \"Oh, there's a beer here.\"",
+    "payoff": "A boar charges and slams her into a tree: \"Oh f***, there's a f***ing boar, dude! Excuse me, I just got this shotgun and you charge me? When I'm trying to drink beer?\"",
+    "uncertainty": "Small streamer, no facecam (voice carries the reaction). The boar hit is mid-distance but readable.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"I just got this shotgun and you charge me? When I'm trying to drink beer?\" 🐗🍺 🎥 twitch.tv/ssohpkc",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Tue 2026-12-15 18:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep range re-encoded, two-pass loudnorm -14 LUFS / TP -1.5 (+1.4 dB limiter touch-up to reach -14.3), 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "26616.33",
+   "out": "26628.73"
+  },
+  {
+   "id": "2026-12-15_dahlia_cop_kick_cute_outfit",
+   "streamer": "dahlia",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/dahlia/clip/DaintyAgitatedDonutTwitchRaid-4aoGPvhAEbd2Et-X",
+   "source_type": "Twitch VOD 2958593466 HLS segments at 1080p60",
+   "source_file": "VOD seconds 14324-14374 (scratch, not committed)",
+   "vod": "2958593466",
+   "vod_note": "Twitch videoOffsetSeconds 14364 is ~30s late. Window 14260-14440 read: coconut slushy at a market stall, rides a scooter, bumps a police car, the cop gets out and kicks her flat, she runs, 'that was literally police brutality... he kicked me in the back for bumping into his car with a scooter. Unarmed and a cute outfit.' Then switching characters; nothing funnier.",
+   "upload_date": "2026-12-14",
+   "broadcast_date": "2026-12-14",
+   "cuts": [
+    [
+     "14338.06",
+     "14348.11"
+    ],
+    [
+     "14364.61",
+     "14366.81"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full uncropped 1080p frame, her small cam stays bottom-right. No blur, no burned text."
+   },
+   "moment_key": "dahlia_scooter_bumps_police_car_cop_kicks_her_dont_arrest_me_thats_crazy_unarmed_and_a_cute_outfit",
+   "screen": {
+    "setup": "Lucia rides a rental scooter past a market and bumps into a police car.",
+    "payoff": "The cop gets out and kicks her flat: \"No, no, don't arrest me... That's crazy! That is crazy!\" then, running off, \"Unarmed and a cute outfit!\"",
+    "uncertainty": "Mid-size streamer, mild delivery. One jump cut (drops 16s of her running while she explains). SPARE.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"Unarmed and a cute outfit!\" 🛴🚔 Bumped a cop car with a scooter in GTA 6 and got kicked for it 🎥 twitch.tv/dahlia",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Wed 2026-12-16 15:30 (spare)",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> keep ranges cut separately (re-encode), concat, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "14338.06",
+   "out": "14366.81"
   }
  ]
 }
