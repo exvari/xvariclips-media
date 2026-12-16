@@ -269,3 +269,10 @@ Report access failures separately from quality rejections.
 - The hidden alien body in the bunker lab keeps resurfacing under new titles ('Just found an alien'): it is the approved speed_alien_ksi moment. Treat any green-lit alien-on-a-table clip as a duplicate.
 - A callback said only in words (granny: gnome's undies 'like Tommy Vercetti's shirt') doesn't count when the thing isn't readable on screen.
 - Twitch videoOffsetSeconds was ~6s late (ssohpkc) and ~30s late (dahlia); align on words.
+
+## Sourcing lessons (2026-12-16 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but no new callback today: the Niko/Jimmy titles were the 12-09 club scenes again, and the alien titles were the bunker-lab body (speed_alien_ksi) and the UFO beam.
+- 125 strip-screened (3,920 GTA VI clips from a 139-channel 7d pass + category, 3,345 new after filters), 41 transcribed, 21 watched, 2 verified in context, 1 kept (kruzadar_dodge_ram_himself, funny lane, jinx recipe). About 1 in 4 unsafe on frames, the highest rate in a week.
+- A new random event is everywhere: protesters free a polar bear from a truck and it mauls the crowd (3 streamers this week). It's the hasan_pet_big_cat beat the owner already rejected, with blood on the road: skip it.
+- kruzadar's VOD only goes up to 900p60 ('Source'); vod_window.py silently falls back to 720p60 when 1080p60 is missing. Check `yt-dlp -F` and pass the source quality by name.
+- Twitch videoOffsetSeconds was ~31s late (kruzadar); align on words.
