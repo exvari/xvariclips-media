@@ -1,6 +1,6 @@
 {
- "batch": "daily 2026-12-16",
- "window": "Twitch GTA VI category (24h/7d first page) + 7d channel pass (139 channels) + Kick 9 channels; 125 picked, downloaded and strip-screened, 41 transcribed, 21 watched at 1-3 fps, 2 verified in context (kruzadar, dahlia). Buffer not used (owner direction 2026-12-10): clip handed to the owner via tools/today.md",
+ "batch": "2026-12-17 daily",
+ "window": "7d channel pass (141 Twitch channels) + category GQL (94 24h + 99 7d, IntegrityCheckFailed after page 1) + Kick (9 channels, 3 GTA VI). 3,645 unique GTA VI, 3,311 new, 3,171 after title filters; 223 strip-screened and transcribed (base.en), 12 watched at 2 fps, 4 VOD windows pulled, 1 kept.",
  "clips": [
   {
    "id": "2026-11-22_speed_alien_ksi",
@@ -1564,6 +1564,62 @@
   "render": "ffmpeg by hand: source 900p60 VOD HLS window -> one range (re-encode), scale 1920x1080 lanczos, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
   "in": "3307.12",
   "out": "3325.02"
- }
+ },
+  {
+   "id": "2026-12-17_daddydimmu_died_slipping_three_feet",
+   "streamer": "daddydimmutv",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/daddydimmutv/clip/CourteousNimbleRabbitDAESuppy-IQKiWYV59SoUeAzu",
+   "source_type": "Twitch VOD 2955382529 HLS segments at 1080p60 (Source)",
+   "source_file": "VOD seconds 5366.9-5426.9 (scratch, not committed)",
+   "vod": "2955382529",
+   "vod_note": "Twitch videoOffsetSeconds 5408 is ~32s late. Window 5357-5487 read: mission ride as Jason with Lucia ('Lou') on the back of a bobber; 'Wait, is Lucia's aunt a b-? She's watching your- oh' -> they crash into a coach and a car (Lucia lands on a car bonnet with her skirt up: left out of the cut), both get up 'Hey, we're good', she tries to hop back on, misses, falls flat on the road: WASTED / LUCIA DIED. Roast over the wasted screen, then 'GOD DAMN IT! STUPID ASS MOTHERF-', then 'You know, I was doing so good on my anger lately... I gotta go back to therapy' (left out: would push it to ~27s). Nothing funnier after.",
+   "upload_date": "2026-12-11",
+   "broadcast_date": "2026-12-11",
+   "cuts": [
+    [
+     "5387.93",
+     "5403.28"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full frame, his cam stays bottom-right. Gentle 1.12x crop (crop=1714:964:206:116, scale back to 1080p) to drop the streamer's sports-betting promo text in the top-left corner; cam and action untouched. No blur, no burned text."
+   },
+   "moment_key": "daddydimmu_jason_bobber_lucia_lou_misses_the_hop_falls_dies_im_glad_you_died_first_off_you_died_from_slipping_three_feet",
+   "screen": {
+    "setup": "Right after surviving a bus crash, Jason waits on the bike while Lucia tries to hop on the back ('I'm gonna do it, I'm gonna do it... god damn it Lou, get on the f-').",
+    "payoff": "She misses, falls flat on the road and dies (WASTED, LUCIA DIED); he roasts her: 'Lou, I'm glad you died. First off, you died from f***ing slipping three feet. All right, you dumb b-. God damn it!'",
+    "uncertainty": "Small streamer. The fall is clear but mid-frame, and the last ~2.5s are the black 'LUCIA DIED' card with his cam while he says 'God damn it'. The bus crash setup is not in the cut (unsafe frame), so the caption carries it. Profanity heavy but unbleeped, as the rules want.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"First off, you died from slipping three feet.\" 💀🏍️ She survived a bus crash 10 seconds earlier 🎥 twitch.tv/daddydimmutv",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Thu 2026-12-17 15:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window -> one range 21.0-36.35s of window (re-encode), crop=1714:964:206:116 + scale 1920x1080 lanczos, two-pass loudnorm -14 LUFS / TP -1.5, 30/50ms audio fades; 1920x1080 60fps h264 high yuv420p CRF20 veryfast",
+   "in": "5387.93",
+   "out": "5403.28"
+  }
  ]
 }

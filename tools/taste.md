@@ -276,3 +276,12 @@ Report access failures separately from quality rejections.
 - A new random event is everywhere: protesters free a polar bear from a truck and it mauls the crowd (3 streamers this week). It's the hasan_pet_big_cat beat the owner already rejected, with blood on the road: skip it.
 - kruzadar's VOD only goes up to 900p60 ('Source'); vod_window.py silently falls back to 720p60 when 1080p60 is missing. Check `yt-dlp -F` and pass the source quality by name.
 - Twitch videoOffsetSeconds was ~31s late (kruzadar); align on words.
+
+## Sourcing lessons (2026-12-17 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but no new callback today: 'push the damn boat' (darkviperau) is a rant, 'Mr. Gta4 himself' is the 12-09 Niko club scene, the easter-egg hunt titles are the 12-14 ghost ship.
+- 223 strip-screened and transcribed (3,645 GTA VI clips from a 141-channel 7d pass + category, 3,171 new after filters), 12 watched, 4 VOD windows pulled, 1 kept (daddydimmu_died_slipping_three_feet, funny lane, roast recipe). About 1 in 9 unsafe on frames.
+- base.en at 480p transcribed all 223 clips in ~15 min on 2 CPUs once the strips were done (~2-4s per clip); fine for screening, use medium.en on the final file.
+- When the setup frame is unsafe (a ragdoll with the skirt up after a crash), start the cut after it and put the setup in the post caption ('she survived a bus crash 10 seconds earlier'), true to the VOD.
+- Streamer overlays can carry sports-betting promo codes ('Code DaddyD On Underdog Fantasy'); a 1.12x crop (crop=1714:964:206:116, scale back to 1080p) drops a top-left promo without touching a bottom-right cam.
+- Moments clipped by 3-4 viewers (sneegsnag heli tail-whip x4) are popular on stream but can still be DMCA-muted in the VOD (he was singing along to music), so the line can't be verified.
+- Twitch videoOffsetSeconds was ~32s late (daddydimmutv); jerma985's offset didn't land on the moment at all.
