@@ -285,3 +285,12 @@ Report access failures separately from quality rejections.
 - Streamer overlays can carry sports-betting promo codes ('Code DaddyD On Underdog Fantasy'); a 1.12x crop (crop=1714:964:206:116, scale back to 1080p) drops a top-left promo without touching a bottom-right cam.
 - Moments clipped by 3-4 viewers (sneegsnag heli tail-whip x4) are popular on stream but can still be DMCA-muted in the VOD (he was singing along to music), so the line can't be verified.
 - Twitch videoOffsetSeconds was ~32s late (daddydimmutv); jerma985's offset didn't land on the moment at all.
+
+## Sourcing lessons (2026-12-18 daily run, auto)
+- No Buffer (owner 12-10): no Step 0 metrics; the clip went to the owner in tools/today.md. Performance ranking unchanged from 12-09 (meme/nostalgia easter eggs ~10x everything else), but no new callback today: 'Tommy Vercetti is back', 'gta IV c10' and 'Welcome to Vice City' are stream titles over ordinary story footage.
+- 175 strip-screened and transcribed (4,195 GTA VI clips from a 144-channel 7d pass + category, 3,503 new after filters), 19 watched, 5 VOD windows pulled, 1 kept (julien_zero_car_crashes, funny lane, jinx recipe). About 1 in 6 unsafe on frames.
+- Subscriber-only VODs exist (muvaellaivy): yt-dlp says 'subscriber-only content'. The context check can't be done there, so the clip can't pass, however good it looks.
+- Lucia's default-ish outfits now include a bikini top + mini skirt; a great line (edybot 'That's a little shallow', 5 viewer clips) still fails on frames when the camera sits behind or above her.
+- Passenger dialogue: when Lucia rides along, her subtitled lines ('Something about him's way off') can be mistaken for the streamer in a transcript. Check the subtitles before quoting.
+- small.en invented 'Get out, get out' and 'The fuck?' over crash audio again; medium.en and a second pass on the 1080p audio had silence there. Quote only lines two passes agree on.
+- Twitch videoOffsetSeconds was ~52s late (julien), ~45s late (edybot), ~35s late (teawithmandy).

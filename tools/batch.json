@@ -1621,5 +1621,70 @@
    "in": "5387.93",
    "out": "5403.28"
   }
+,
+  {
+   "id": "2026-12-18_julien_zero_car_crashes",
+   "streamer": "julien",
+   "platform": "Twitch",
+   "game": "Grand Theft Auto VI",
+   "content_type": "funny_clip",
+   "status": "handed-to-owner",
+   "source_url": "https://www.twitch.tv/julien/clip/PopularSmoggyBaguetteTwitchRaid-6ZWei4Cd-fuBbHIB",
+   "source_type": "Twitch VOD 2959972227 HLS segments at 1080p60",
+   "source_file": "VOD seconds 2880-2960 (scratch, not committed)",
+   "vod": "2959972227",
+   "vod_note": "Twitch videoOffsetSeconds 2952 is ~52s late (the viewer clip starts ~2899). Windows 2920-3040 (720p60) and 2880-2960 (1080p60) read: side quest drive with Lucia in the passenger seat; 'All right, my goal for tonight is to have zero car crashes. I feel like we can do it. Just a perfect record on the road. Didn't touch anyone.' ~27s of clean driving, then on a freeway ramp the car clips the divider, launches vertical, flips several times and slides on its roof; a box truck stops behind it; 11s of silence, then 'That was the literal biggest car crash I've ever been in in this game.' Jason crawls out. Chat: 'julien are you serious', 'NEVERMIND', 'welp'. 'Something about him is way off' over the launch is Lucia's game dialogue (subtitled). Next speech is ~13s later ('I got this. I can fix this'), nothing funnier. small.en heard 'Get out, get out' and 'The fuck?' in the crash; medium.en and a second small.en pass on the 1080p audio did not, so they are not quoted.",
+   "upload_date": "2026-12-16",
+   "broadcast_date": "2026-12-16",
+   "cuts": [
+    [
+     "2899.10",
+     "2902.90"
+    ],
+    [
+     "2934.70",
+     "2940.80"
+    ],
+    [
+     "2948.20",
+     "2953.40"
+    ]
+   ],
+   "label": null,
+   "layout": {
+    "mode": "landscape",
+    "facecam": null,
+    "game": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "blur": [],
+    "note": "Full frame, uncropped; his cam stays top-left where the stream has it (shown once). No blur, no burned text. Small New Balance logo in the stream overlay top-left, no betting promo."
+   },
+   "moment_key": "julien_my_goal_tonight_zero_car_crashes_car_launches_off_freeway_divider_flips_onto_roof_that_was_the_literal_biggest_car_crash_ive_ever_been_in",
+   "screen": {
+    "setup": "He announces his goal for the night: 'All right, my goal for tonight is to have zero car crashes.'",
+    "payoff": "Two jump cuts later his car clips a freeway divider, launches straight up, flips and lands on its roof in front of a truck; deadpan: 'That was the literal biggest car crash I've ever been in in this game.'",
+    "uncertainty": "Small streamer (176-view clip). Jinx recipe (caseoh_keep_it_pristine shape) with a deadpan line like nick_train_doors; his face stays calm (no loud reaction). Two jump cuts: the setup and the crash are ~32s apart in the VOD, and there are 11s of silence between the landing and the line.",
+    "boundaries_checked": true
+   },
+   "posting": {
+    "tiktok": "\"My goal for tonight is to have zero car crashes.\" Half a minute later... \ud83d\udc80\ud83d\ude97 \ud83c\udfa5 twitch.tv/julien",
+    "hashtags_tiktok": [
+     "#gta6",
+     "#gtavi",
+     "#gta6funny",
+     "#gaming",
+     "#fyp"
+    ],
+    "suggested_slot_pt": "Fri 2026-12-18 15:30",
+    "cover_text": null
+   },
+   "render": "ffmpeg by hand: 1080p60 VOD HLS window (start 2880.0) -> three ranges 19.10-22.90, 54.70-60.80, 68.20-73.40 of the window, each as its own input, concat with 30ms in / 50-150ms out audio fades; two-pass loudnorm -14 LUFS / TP -1.5; 1920x1080 60fps h264 high yuv420p CRF20 veryfast. Script: render_j.sh (scratch).",
+   "in": "2899.10",
+   "out": "2953.40"
+  }
  ]
 }
